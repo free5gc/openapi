@@ -52,6 +52,7 @@ const (
 var (
 	defaultHTTP2ClientsMu     sync.RWMutex
 	defaultTLSVerify          = TLSVerify
+	defaultMutualTLS          bool
 	defaultReadIdleTimeout    = TransportReadIdleTimeout
 	defaultPingTimeout        = TransportPingTimeout
 	innerHTTP2Client          = NewHttp2Client(true, TLSVerify, ClientTimeout, TransportReadIdleTimeout, TransportPingTimeout)
@@ -76,9 +77,21 @@ func ConfigureHTTP2Clients(readIdleTimeout, pingTimeout time.Duration, verifyOpt
 	if readIdleTimeout < 0 || pingTimeout < 0 {
 		return fmt.Errorf("readIdleTimeout and pingTimeout must not be negative")
 	}
+	// Explicit per-process provisioning lets existing NF startup code supply
+	// identity through the common client without copying transport code per NF.
+	if configPath := os.Getenv(ClientTLSConfigEnv); configPath != "" {
+		if !verify {
+			return fmt.Errorf("%s requires outgoing TLS verification to be enabled", ClientTLSConfigEnv)
+		}
+		opts, err := readHTTP2ClientTLSOptions(configPath)
+		if err != nil {
+			return err
+		}
+		return ConfigureHTTP2ClientsWithTLS(readIdleTimeout, pingTimeout, opts, verify)
+	}
 	defaultHTTP2ClientsMu.Lock()
 	defer defaultHTTP2ClientsMu.Unlock()
-	if readIdleTimeout == defaultReadIdleTimeout && pingTimeout == defaultPingTimeout && verify == defaultTLSVerify {
+	if !defaultMutualTLS && readIdleTimeout == defaultReadIdleTimeout && pingTimeout == defaultPingTimeout && verify == defaultTLSVerify {
 		return nil
 	}
 	previous := []*http.Client{innerHTTP2Client, innerHTTP2CleartextClient, nfmHTTP2Client, nfmHTTP2CleartextClient}
@@ -89,6 +102,7 @@ func ConfigureHTTP2Clients(readIdleTimeout, pingTimeout time.Duration, verifyOpt
 	innerHTTP2CleartextClientInstance = nil
 	nfmHTTP2CleartextClientInstance = nil
 	defaultReadIdleTimeout, defaultPingTimeout, defaultTLSVerify = readIdleTimeout, pingTimeout, verify
+	defaultMutualTLS = false
 	for _, client := range previous {
 		client.CloseIdleConnections()
 	}
