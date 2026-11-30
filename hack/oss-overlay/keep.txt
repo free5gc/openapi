@@ -1,5 +1,0 @@
-# Hand-written files inside generated areas (models/ and <nf>/<service>/).
-# apply.sh keeps these, and every *_test.go there, when it replaces the generated code.
-models/model_ausf_ueau_ue_authentication_ctx_links.go
-models/model_create_sm_policy_sm_policy_update_notification_response200_partial.go
-nrf/AccTok/api_access_token_request_cca.go
