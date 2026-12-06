@@ -1,0 +1,518 @@
+[
+ {
+  "struct": "Amf_Comm_RegistrationContextContainer",
+  "json": "initialAmfN2ApId",
+  "type": "*int64",
+  "schema": "NGAP"
+ },
+ {
+  "struct": "Amf_EvtExpos_AmfEvent",
+  "json": "refId",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Amf_EvtExpos_AmfEventReport",
+  "json": "refId",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Amf_EvtExpos_AmfEventSubscriptionInfo",
+  "json": "refIdList",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Chf_ConvCharging_AnnouncementInformation",
+  "json": "announcementIdentifier",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_AnnouncementInformation",
+  "json": "announcementPriority",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_GrantedUnit",
+  "json": "time",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_IMSChargingInformation",
+  "json": "causeCode",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_ISUPCause",
+  "json": "iSUPCauseLocation",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_ISUPCause",
+  "json": "iSUPCauseValue",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_MMSChargingInformation",
+  "json": "messageSize",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_MessageBody",
+  "json": "contentLength",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_MultipleQFIcontainer",
+  "json": "time",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_N2ConnectionChargingInformation",
+  "json": "amfUeNgapId",
+  "type": "int64",
+  "schema": "NGAP"
+ },
+ {
+  "struct": "Chf_ConvCharging_N2ConnectionChargingInformation",
+  "json": "ranUeNgapId",
+  "type": "int64",
+  "schema": "NGAP"
+ },
+ {
+  "struct": "Chf_ConvCharging_NEFChargingInformation",
+  "json": "aPIResultCode",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_PDUContainerInformation",
+  "json": "afChargingIdentifier",
+  "type": "uint32",
+  "schema": "ChargingId"
+ },
+ {
+  "struct": "Chf_ConvCharging_PDUSessionChargingInformation",
+  "json": "homeProvidedChargingId",
+  "type": "uint32",
+  "schema": "ChargingId"
+ },
+ {
+  "struct": "Chf_ConvCharging_PDUSessionInformation",
+  "json": "pDUSessionPairID",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_QFIContainerInformation",
+  "json": "3gppChargingId",
+  "type": "uint32",
+  "schema": "ChargingId"
+ },
+ {
+  "struct": "Chf_ConvCharging_ReauthorizationDetails",
+  "json": "serviceId",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_RegistrationChargingInformation",
+  "json": "amfUeNgapId",
+  "type": "int64",
+  "schema": "NGAP"
+ },
+ {
+  "struct": "Chf_ConvCharging_RegistrationChargingInformation",
+  "json": "ranUeNgapId",
+  "type": "int64",
+  "schema": "NGAP"
+ },
+ {
+  "struct": "Chf_ConvCharging_RequestedUnit",
+  "json": "time",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_SIPEventType",
+  "json": "expiresHeader",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_SMSChargingInformation",
+  "json": "messageSize",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_SMSChargingInformation",
+  "json": "numberofMessagesSent",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_SMSChargingInformation",
+  "json": "sMSequenceNumber",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_SMSChargingInformation",
+  "json": "sMSresult",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_ServerCapabilities",
+  "json": "mandatoryCapability",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_ServerCapabilities",
+  "json": "optionalCapability",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_SupplementaryService",
+  "json": "numberOfDiversions",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_SupplementaryService",
+  "json": "numberOfParticipants",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_Trigger",
+  "json": "eventLimit",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_Trigger",
+  "json": "maxNumberOfccc",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_UsedUnitContainer",
+  "json": "serviceId",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_UsedUnitContainer",
+  "json": "time",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_ConvCharging_VariablePart",
+  "json": "variablePartOrder",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_OfflineOnlyCharging_MultipleQFIcontainer",
+  "json": "time",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_OfflineOnlyCharging_Trigger",
+  "json": "eventLimit",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_OfflineOnlyCharging_Trigger",
+  "json": "maxNumberOfccc",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_OfflineOnlyCharging_UsedUnitContainer",
+  "json": "serviceId",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Chf_OfflineOnlyCharging_UsedUnitContainer",
+  "json": "time",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Nrf_NFDisc_SearchResult",
+  "json": "numNfInstComplete",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Pcf_MBSPolicyControl_MbsChargingData",
+  "json": "mbsRatingGrp",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Pcf_PolAuth_AccessNetChargingIdentifier",
+  "json": "accNetChaIdValue",
+  "type": "uint32",
+  "schema": "ChargingId"
+ },
+ {
+  "struct": "Pcf_PolAuth_MediaComponent",
+  "json": "sharingKeyDl",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Pcf_PolAuth_MediaComponent",
+  "json": "sharingKeyUl",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Pcf_PolAuth_MediaComponentRm",
+  "json": "sharingKeyDl",
+  "type": "uint32",
+  "schema": "Uint32Rm"
+ },
+ {
+  "struct": "Pcf_PolAuth_MediaComponentRm",
+  "json": "sharingKeyUl",
+  "type": "uint32",
+  "schema": "Uint32Rm"
+ },
+ {
+  "struct": "Pcf_PolAuth_MpxMediaInfo",
+  "json": "ssrcId",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Pcf_PolAuth_RttFlowReference",
+  "json": "sharedKey",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Pcf_PolAuth_RttFlowReferenceRm",
+  "json": "sharedKey",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Pcf_SMPolCtrl_AccNetChId",
+  "json": "accNetChaIdValue",
+  "type": "uint32",
+  "schema": "ChargingId"
+ },
+ {
+  "struct": "Pcf_SMPolCtrl_ChargingData",
+  "json": "afChargingIdentifier",
+  "type": "uint32",
+  "schema": "ChargingId"
+ },
+ {
+  "struct": "Pcf_SMPolCtrl_ChargingData",
+  "json": "serviceId",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Pcf_SMPolCtrl_TsnBridgeInfo",
+  "json": "bridgeId",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Pcf_SMPolCtrl_TsnBridgeInfo",
+  "json": "mtuIpv6",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Smf_EvtExpos_EventNotification",
+  "json": "referenceId",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Smf_EvtExpos_EventSubscription",
+  "json": "bundleId",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Smf_EvtExpos_EventSubscription",
+  "json": "referenceId",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Smf_PDUSess_TscAssistanceInformation",
+  "json": "periodicity",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Udm_EvtExpos_MonitoringReport",
+  "json": "referenceId",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Udm_PP_5GVnGroupConfiguration",
+  "json": "referenceId",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Udm_PP_AppSpecificExpectedUeBehaviour",
+  "json": "referenceId",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Udm_PP_EcRestriction",
+  "json": "referenceId",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Udm_PP_ExpectedUeBehaviour",
+  "json": "referenceId",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Udm_PP_ExpectedUeBehaviourExtension",
+  "json": "referenceId",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Udm_PP_LcsPrivacy",
+  "json": "referenceId",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Udm_PP_PpActiveTime",
+  "json": "referenceId",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Udm_PP_PpDataEntry",
+  "json": "referenceId",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Udm_PP_PpDlPacketCountExt",
+  "json": "referenceId",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Udm_PP_PpMaximumLatency",
+  "json": "referenceId",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Udm_PP_PpMaximumResponseTime",
+  "json": "referenceId",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Udm_PP_PpSubsRegTimer",
+  "json": "referenceId",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Udm_PP_RangingSlPrivacy",
+  "json": "referenceId",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Upf_EvtExpos_ExtQosMonitoringMeasurement",
+  "json": "dlPacketDelay",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Upf_EvtExpos_ExtQosMonitoringMeasurement",
+  "json": "rtrPacketDelay",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Upf_EvtExpos_ExtQosMonitoringMeasurement",
+  "json": "ulPacketDelay",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Upf_EvtExpos_QosMonitoringMeasurement",
+  "json": "dlPacketDelay",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Upf_EvtExpos_QosMonitoringMeasurement",
+  "json": "rtrPacketDelay",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Upf_EvtExpos_QosMonitoringMeasurement",
+  "json": "ulPacketDelay",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Upf_EvtExpos_UpfEventSubscription",
+  "json": "bundleId",
+  "type": "uint32",
+  "schema": "Uint32"
+ },
+ {
+  "struct": "Upf_EvtExpos_VolumeMeasurement",
+  "json": "dlNbOfPackets",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Upf_EvtExpos_VolumeMeasurement",
+  "json": "totalNbOfPackets",
+  "type": "uint64",
+  "schema": "Uint64"
+ },
+ {
+  "struct": "Upf_EvtExpos_VolumeMeasurement",
+  "json": "ulNbOfPackets",
+  "type": "uint64",
+  "schema": "Uint64"
+ }
+]

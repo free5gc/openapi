@@ -1,6 +1,7 @@
 package openapi
 
 import (
+	"context"
 	tlsX509 "crypto/x509"
 	"errors"
 	"fmt"
@@ -166,10 +167,53 @@ func TestAddQueryParams(t *testing.T) {
 			queryParamString: "color=red&color=blue&color=yellow",
 		},
 		{
+			// TS 29.501 clause 5.3.13: the separators are not escaped.
 			name:             "strings csv",
 			obj:              []string{"red", "blue", "yellow"},
 			format:           "csv",
-			queryParamString: "color=" + url.QueryEscape("red,blue,yellow"),
+			queryParamString: "color=red,blue,yellow",
+		},
+		{
+			// TS 29.501 clause 5.3.13: a comma inside a value is escaped.
+			name:             "strings csv with a comma in a value",
+			obj:              []string{"dark,red", "blue"},
+			format:           "csv",
+			queryParamString: "color=dark%2Cred,blue",
+		},
+		{
+			name:             "strings csv with a space in a value",
+			obj:              []string{"dark red", "blue"},
+			format:           "csv",
+			queryParamString: "color=dark+red,blue",
+		},
+		{
+			name:             "one string csv",
+			obj:              []string{"red"},
+			format:           "csv",
+			queryParamString: "color=red",
+		},
+		{
+			name:             "named strings csv",
+			obj:              []testColor{"red", "blue"},
+			format:           "csv",
+			queryParamString: "color=red,blue",
+		},
+		{
+			// Used to panic: the multi branch asserted obj.([]string).
+			name:             "named strings multi",
+			obj:              []testColor{"red", "blue"},
+			format:           "multi",
+			queryParamString: "color=red&color=blue",
+		},
+		{
+			// TS 29.501 clause 5.3.13: arrays of JSON objects use the JSON syntax.
+			name: "objects csv",
+			obj: []models.PlmnId{
+				{Mcc: "208", Mnc: "93"},
+				{Mcc: "466", Mnc: "92"},
+			},
+			format:           "csv",
+			queryParamString: "color=" + url.QueryEscape(`[{"mcc":"208","mnc":"93"},{"mcc":"466","mnc":"92"}]`),
 		},
 		{
 			name:             "strings pipes",
@@ -209,9 +253,27 @@ func TestAddQueryParams(t *testing.T) {
 			queryParams := url.Values{}
 			err := AddQueryParams(&queryParams, "color", tc.obj, tc.format)
 			require.NoError(t, err)
-			require.Equal(t, tc.queryParamString, queryParams.Encode())
+			require.Equal(t, tc.queryParamString, encodeQuery(queryParams))
 		})
 	}
+}
+
+type testColor string
+
+func TestPrepareRequestArrayQuery(t *testing.T) {
+	queryParams := url.Values{}
+	require.NoError(t, AddQueryParams(&queryParams, "appId", []string{"app1", "app2"}, "csv"))
+	// A JSON query parameter keeps its commas escaped (TS 29.500 clause 5.2.10.2).
+	require.NoError(t, AddQueryParams(&queryParams, "plmn-id",
+		models.PlmnId{Mcc: "208", Mnc: "93"}, "application/json"))
+
+	req, err := PrepareRequest(context.Background(), &clientTestConfiguration{},
+		"http://udr.example/nudr-dr/v2/application-data/pfds", http.MethodGet, nil,
+		map[string]string{}, queryParams, url.Values{}, "", "", nil)
+	require.NoError(t, err)
+	require.Equal(t,
+		"appId=app1,app2&plmn-id="+url.QueryEscape(`{"mcc":"208","mnc":"93"}`),
+		req.URL.RawQuery)
 }
 
 func TestMultipartDeserialize_LargerThanBuffer(t *testing.T) {
