@@ -181,7 +181,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) CreateOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -194,7 +194,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) CreateOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -207,7 +207,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) CreateOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -220,7 +220,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) CreateOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -233,7 +233,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) CreateOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -246,7 +246,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) CreateOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -259,7 +259,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) CreateOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -272,7 +272,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) CreateOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -285,7 +285,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) CreateOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -298,7 +298,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) CreateOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -311,7 +311,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) CreateOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -431,7 +431,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) DeleteOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -444,7 +444,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) DeleteOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -457,7 +457,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) DeleteOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -470,7 +470,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) DeleteOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -483,7 +483,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) DeleteOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -496,7 +496,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) DeleteOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -509,7 +509,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) DeleteOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -522,7 +522,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) DeleteOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -688,7 +688,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) ModifyOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -701,7 +701,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) ModifyOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -714,7 +714,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) ModifyOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -727,7 +727,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) ModifyOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -740,7 +740,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) ModifyOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -753,7 +753,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) ModifyOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -766,7 +766,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) ModifyOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -779,7 +779,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) ModifyOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -792,7 +792,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) ModifyOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -805,7 +805,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) ModifyOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -818,7 +818,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) ModifyOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1030,7 +1030,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) QueryOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1043,7 +1043,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) QueryOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1056,7 +1056,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) QueryOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1069,7 +1069,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) QueryOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1086,7 +1086,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) QueryOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1099,7 +1099,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) QueryOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1112,7 +1112,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) QueryOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1125,7 +1125,7 @@ func (a *OperatorSpecificDataContainerDocumentApiService) QueryOperSpecData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError

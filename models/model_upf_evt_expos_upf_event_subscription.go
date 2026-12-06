@@ -45,7 +45,7 @@ type Upf_EvtExpos_UpfEventSubscription struct {
 	BundlingAllowed bool `json:"bundlingAllowed,omitempty" yaml:"bundlingAllowed,omitempty" bson:"bundlingAllowed,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	BundleId int32 `json:"bundleId,omitempty" yaml:"bundleId,omitempty" bson:"bundleId,omitempty"`
+	BundleId uint32 `json:"bundleId,omitempty" yaml:"bundleId,omitempty" bson:"bundleId,omitempty"`
 
 	// String providing an URI formatted according to RFC 3986.
 	BundledEventNotifyUri string `json:"bundledEventNotifyUri,omitempty" yaml:"bundledEventNotifyUri,omitempty" bson:"bundledEventNotifyUri,omitempty"`

@@ -152,7 +152,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -165,7 +165,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -178,7 +178,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -191,7 +191,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -204,7 +204,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -217,7 +217,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -230,7 +230,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -243,7 +243,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -256,7 +256,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -269,7 +269,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -282,7 +282,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -399,7 +399,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -412,7 +412,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -425,7 +425,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -438,7 +438,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -451,7 +451,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -464,7 +464,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -477,7 +477,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -490,7 +490,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -503,7 +503,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -516,7 +516,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -529,7 +529,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) CreateIndividualAppli
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -672,7 +672,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) ReadApplicationDataCh
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -685,7 +685,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) ReadApplicationDataCh
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -698,7 +698,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) ReadApplicationDataCh
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -711,7 +711,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) ReadApplicationDataCh
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -728,7 +728,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) ReadApplicationDataCh
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -741,7 +741,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) ReadApplicationDataCh
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -754,7 +754,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) ReadApplicationDataCh
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -767,7 +767,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) ReadApplicationDataCh
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -780,7 +780,7 @@ func (a *ApplicationDataSubscriptionsCollectionApiService) ReadApplicationDataCh
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError

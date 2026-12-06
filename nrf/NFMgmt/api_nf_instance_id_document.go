@@ -136,7 +136,7 @@ func (a *NFInstanceIDDocumentApiService) DeregisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		apiError.ErrorModel = v
@@ -150,7 +150,7 @@ func (a *NFInstanceIDDocumentApiService) DeregisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		apiError.ErrorModel = v
@@ -164,7 +164,7 @@ func (a *NFInstanceIDDocumentApiService) DeregisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -177,7 +177,7 @@ func (a *NFInstanceIDDocumentApiService) DeregisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -190,7 +190,7 @@ func (a *NFInstanceIDDocumentApiService) DeregisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -203,7 +203,7 @@ func (a *NFInstanceIDDocumentApiService) DeregisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -216,7 +216,7 @@ func (a *NFInstanceIDDocumentApiService) DeregisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -229,7 +229,7 @@ func (a *NFInstanceIDDocumentApiService) DeregisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -242,7 +242,7 @@ func (a *NFInstanceIDDocumentApiService) DeregisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -255,7 +255,7 @@ func (a *NFInstanceIDDocumentApiService) DeregisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -268,7 +268,7 @@ func (a *NFInstanceIDDocumentApiService) DeregisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -426,7 +426,7 @@ func (a *NFInstanceIDDocumentApiService) GetNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		apiError.ErrorModel = v
@@ -440,7 +440,7 @@ func (a *NFInstanceIDDocumentApiService) GetNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		apiError.ErrorModel = v
@@ -454,7 +454,7 @@ func (a *NFInstanceIDDocumentApiService) GetNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -467,7 +467,7 @@ func (a *NFInstanceIDDocumentApiService) GetNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -480,7 +480,7 @@ func (a *NFInstanceIDDocumentApiService) GetNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -493,7 +493,7 @@ func (a *NFInstanceIDDocumentApiService) GetNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -510,7 +510,7 @@ func (a *NFInstanceIDDocumentApiService) GetNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -523,7 +523,7 @@ func (a *NFInstanceIDDocumentApiService) GetNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -536,7 +536,7 @@ func (a *NFInstanceIDDocumentApiService) GetNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -549,7 +549,7 @@ func (a *NFInstanceIDDocumentApiService) GetNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -562,7 +562,7 @@ func (a *NFInstanceIDDocumentApiService) GetNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -575,7 +575,7 @@ func (a *NFInstanceIDDocumentApiService) GetNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -588,7 +588,7 @@ func (a *NFInstanceIDDocumentApiService) GetNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -798,7 +798,7 @@ func (a *NFInstanceIDDocumentApiService) RegisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		apiError.ErrorModel = v
@@ -812,7 +812,7 @@ func (a *NFInstanceIDDocumentApiService) RegisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		apiError.ErrorModel = v
@@ -828,7 +828,7 @@ func (a *NFInstanceIDDocumentApiService) RegisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.Nrf_NFMgmt_NFProfileRegistrationError, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -841,7 +841,7 @@ func (a *NFInstanceIDDocumentApiService) RegisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -854,7 +854,7 @@ func (a *NFInstanceIDDocumentApiService) RegisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -867,7 +867,7 @@ func (a *NFInstanceIDDocumentApiService) RegisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -880,7 +880,7 @@ func (a *NFInstanceIDDocumentApiService) RegisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -893,7 +893,7 @@ func (a *NFInstanceIDDocumentApiService) RegisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -906,7 +906,7 @@ func (a *NFInstanceIDDocumentApiService) RegisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -919,7 +919,7 @@ func (a *NFInstanceIDDocumentApiService) RegisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -932,7 +932,7 @@ func (a *NFInstanceIDDocumentApiService) RegisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -945,7 +945,7 @@ func (a *NFInstanceIDDocumentApiService) RegisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -958,7 +958,7 @@ func (a *NFInstanceIDDocumentApiService) RegisterNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1161,7 +1161,7 @@ func (a *NFInstanceIDDocumentApiService) UpdateNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		apiError.ErrorModel = v
@@ -1175,7 +1175,7 @@ func (a *NFInstanceIDDocumentApiService) UpdateNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		apiError.ErrorModel = v
@@ -1189,7 +1189,7 @@ func (a *NFInstanceIDDocumentApiService) UpdateNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1202,7 +1202,7 @@ func (a *NFInstanceIDDocumentApiService) UpdateNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1215,7 +1215,7 @@ func (a *NFInstanceIDDocumentApiService) UpdateNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1228,7 +1228,7 @@ func (a *NFInstanceIDDocumentApiService) UpdateNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1241,7 +1241,7 @@ func (a *NFInstanceIDDocumentApiService) UpdateNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1254,7 +1254,7 @@ func (a *NFInstanceIDDocumentApiService) UpdateNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1267,7 +1267,7 @@ func (a *NFInstanceIDDocumentApiService) UpdateNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1280,7 +1280,7 @@ func (a *NFInstanceIDDocumentApiService) UpdateNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1293,7 +1293,7 @@ func (a *NFInstanceIDDocumentApiService) UpdateNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1306,7 +1306,7 @@ func (a *NFInstanceIDDocumentApiService) UpdateNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1319,7 +1319,7 @@ func (a *NFInstanceIDDocumentApiService) UpdateNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1332,7 +1332,7 @@ func (a *NFInstanceIDDocumentApiService) UpdateNFInstance(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError

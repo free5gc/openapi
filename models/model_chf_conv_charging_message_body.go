@@ -6,7 +6,7 @@ type Chf_ConvCharging_MessageBody struct {
 	ContentType string `json:"contentType,omitempty" yaml:"contentType,omitempty" bson:"contentType,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	ContentLength int32 `json:"contentLength,omitempty" yaml:"contentLength,omitempty" bson:"contentLength,omitempty"`
+	ContentLength uint32 `json:"contentLength,omitempty" yaml:"contentLength,omitempty" bson:"contentLength,omitempty"`
 
 	ContentDisposition string `json:"contentDisposition,omitempty" yaml:"contentDisposition,omitempty" bson:"contentDisposition,omitempty"`
 

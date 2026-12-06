@@ -39,7 +39,7 @@ type Chf_ConvCharging_NEFChargingInformation struct {
 	APITargetNetworkFunction *Chf_ConvCharging_NFIdentification `json:"aPITargetNetworkFunction,omitempty" yaml:"aPITargetNetworkFunction,omitempty" bson:"aPITargetNetworkFunction,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	APIResultCode int32 `json:"aPIResultCode,omitempty" yaml:"aPIResultCode,omitempty" bson:"aPIResultCode,omitempty"`
+	APIResultCode uint32 `json:"aPIResultCode,omitempty" yaml:"aPIResultCode,omitempty" bson:"aPIResultCode,omitempty"`
 
 	APIName string `json:"aPIName,omitempty" yaml:"aPIName,omitempty" bson:"aPIName,omitempty"`
 

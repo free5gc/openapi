@@ -153,7 +153,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) CreateHSSSDMSubscriptions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -166,7 +166,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) CreateHSSSDMSubscriptions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -179,7 +179,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) CreateHSSSDMSubscriptions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -192,7 +192,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) CreateHSSSDMSubscriptions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -205,7 +205,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) CreateHSSSDMSubscriptions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -218,7 +218,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) CreateHSSSDMSubscriptions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -231,7 +231,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) CreateHSSSDMSubscriptions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -244,7 +244,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) CreateHSSSDMSubscriptions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -257,7 +257,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) CreateHSSSDMSubscriptions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -270,7 +270,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) CreateHSSSDMSubscriptions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -283,7 +283,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) CreateHSSSDMSubscriptions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -430,7 +430,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) GetHssSDMSubscriptionInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -443,7 +443,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) GetHssSDMSubscriptionInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -456,7 +456,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) GetHssSDMSubscriptionInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -469,7 +469,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) GetHssSDMSubscriptionInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -486,7 +486,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) GetHssSDMSubscriptionInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -499,7 +499,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) GetHssSDMSubscriptionInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -512,7 +512,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) GetHssSDMSubscriptionInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -525,7 +525,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) GetHssSDMSubscriptionInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -702,7 +702,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) ModifyHssSDMSubscriptionInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -715,7 +715,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) ModifyHssSDMSubscriptionInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -728,7 +728,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) ModifyHssSDMSubscriptionInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -741,7 +741,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) ModifyHssSDMSubscriptionInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -754,7 +754,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) ModifyHssSDMSubscriptionInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -767,7 +767,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) ModifyHssSDMSubscriptionInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -780,7 +780,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) ModifyHssSDMSubscriptionInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -793,7 +793,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) ModifyHssSDMSubscriptionInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -806,7 +806,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) ModifyHssSDMSubscriptionInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -819,7 +819,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) ModifyHssSDMSubscriptionInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -832,7 +832,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) ModifyHssSDMSubscriptionInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -963,7 +963,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) RemoveHssSDMSubscriptionsInfo
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -976,7 +976,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) RemoveHssSDMSubscriptionsInfo
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -989,7 +989,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) RemoveHssSDMSubscriptionsInfo
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1002,7 +1002,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) RemoveHssSDMSubscriptionsInfo
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1015,7 +1015,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) RemoveHssSDMSubscriptionsInfo
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1028,7 +1028,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) RemoveHssSDMSubscriptionsInfo
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1041,7 +1041,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) RemoveHssSDMSubscriptionsInfo
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1054,7 +1054,7 @@ func (a *HSSSDMSubscriptionInfoDocumentApiService) RemoveHssSDMSubscriptionsInfo
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError

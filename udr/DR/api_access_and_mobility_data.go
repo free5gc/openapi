@@ -177,7 +177,7 @@ func (a *AccessAndMobilityDataApiService) CreateOrReplaceAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -190,7 +190,7 @@ func (a *AccessAndMobilityDataApiService) CreateOrReplaceAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -203,7 +203,7 @@ func (a *AccessAndMobilityDataApiService) CreateOrReplaceAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -216,7 +216,7 @@ func (a *AccessAndMobilityDataApiService) CreateOrReplaceAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -229,7 +229,7 @@ func (a *AccessAndMobilityDataApiService) CreateOrReplaceAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -242,7 +242,7 @@ func (a *AccessAndMobilityDataApiService) CreateOrReplaceAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -255,7 +255,7 @@ func (a *AccessAndMobilityDataApiService) CreateOrReplaceAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -268,7 +268,7 @@ func (a *AccessAndMobilityDataApiService) CreateOrReplaceAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -281,7 +281,7 @@ func (a *AccessAndMobilityDataApiService) CreateOrReplaceAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -294,7 +294,7 @@ func (a *AccessAndMobilityDataApiService) CreateOrReplaceAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -307,7 +307,7 @@ func (a *AccessAndMobilityDataApiService) CreateOrReplaceAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -427,7 +427,7 @@ func (a *AccessAndMobilityDataApiService) DeleteAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -440,7 +440,7 @@ func (a *AccessAndMobilityDataApiService) DeleteAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -453,7 +453,7 @@ func (a *AccessAndMobilityDataApiService) DeleteAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -466,7 +466,7 @@ func (a *AccessAndMobilityDataApiService) DeleteAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -479,7 +479,7 @@ func (a *AccessAndMobilityDataApiService) DeleteAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -492,7 +492,7 @@ func (a *AccessAndMobilityDataApiService) DeleteAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -505,7 +505,7 @@ func (a *AccessAndMobilityDataApiService) DeleteAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -518,7 +518,7 @@ func (a *AccessAndMobilityDataApiService) DeleteAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -672,7 +672,7 @@ func (a *AccessAndMobilityDataApiService) QueryAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -685,7 +685,7 @@ func (a *AccessAndMobilityDataApiService) QueryAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -698,7 +698,7 @@ func (a *AccessAndMobilityDataApiService) QueryAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -711,7 +711,7 @@ func (a *AccessAndMobilityDataApiService) QueryAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -728,7 +728,7 @@ func (a *AccessAndMobilityDataApiService) QueryAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -741,7 +741,7 @@ func (a *AccessAndMobilityDataApiService) QueryAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -754,7 +754,7 @@ func (a *AccessAndMobilityDataApiService) QueryAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -767,7 +767,7 @@ func (a *AccessAndMobilityDataApiService) QueryAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -780,7 +780,7 @@ func (a *AccessAndMobilityDataApiService) QueryAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -911,7 +911,7 @@ func (a *AccessAndMobilityDataApiService) UpdateAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -924,7 +924,7 @@ func (a *AccessAndMobilityDataApiService) UpdateAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -937,7 +937,7 @@ func (a *AccessAndMobilityDataApiService) UpdateAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -950,7 +950,7 @@ func (a *AccessAndMobilityDataApiService) UpdateAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -963,7 +963,7 @@ func (a *AccessAndMobilityDataApiService) UpdateAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -976,7 +976,7 @@ func (a *AccessAndMobilityDataApiService) UpdateAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -989,7 +989,7 @@ func (a *AccessAndMobilityDataApiService) UpdateAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1002,7 +1002,7 @@ func (a *AccessAndMobilityDataApiService) UpdateAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1015,7 +1015,7 @@ func (a *AccessAndMobilityDataApiService) UpdateAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1028,7 +1028,7 @@ func (a *AccessAndMobilityDataApiService) UpdateAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1041,7 +1041,7 @@ func (a *AccessAndMobilityDataApiService) UpdateAccessAndMobilityData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError

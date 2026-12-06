@@ -107,7 +107,7 @@ type Chf_ConvCharging_IMSChargingInformation struct {
 	ImsApplicationReferenceID string `json:"imsApplicationReferenceID,omitempty" yaml:"imsApplicationReferenceID,omitempty" bson:"imsApplicationReferenceID,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	CauseCode int32 `json:"causeCode,omitempty" yaml:"causeCode,omitempty" bson:"causeCode,omitempty"`
+	CauseCode uint32 `json:"causeCode,omitempty" yaml:"causeCode,omitempty" bson:"causeCode,omitempty"`
 
 	ReasonHeader []string `json:"reasonHeader,omitempty" yaml:"reasonHeader,omitempty" bson:"reasonHeader,omitempty"`
 

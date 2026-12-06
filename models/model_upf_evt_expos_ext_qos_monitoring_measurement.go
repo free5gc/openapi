@@ -6,13 +6,13 @@ package models
 // redundant transmission, the GTP-U path information for which QoS was measured.
 type Upf_EvtExpos_ExtQosMonitoringMeasurement struct {
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	DlPacketDelay int32 `json:"dlPacketDelay,omitempty" yaml:"dlPacketDelay,omitempty" bson:"dlPacketDelay,omitempty"`
+	DlPacketDelay uint32 `json:"dlPacketDelay,omitempty" yaml:"dlPacketDelay,omitempty" bson:"dlPacketDelay,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	UlPacketDelay int32 `json:"ulPacketDelay,omitempty" yaml:"ulPacketDelay,omitempty" bson:"ulPacketDelay,omitempty"`
+	UlPacketDelay uint32 `json:"ulPacketDelay,omitempty" yaml:"ulPacketDelay,omitempty" bson:"ulPacketDelay,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	RtrPacketDelay int32 `json:"rtrPacketDelay,omitempty" yaml:"rtrPacketDelay,omitempty" bson:"rtrPacketDelay,omitempty"`
+	RtrPacketDelay uint32 `json:"rtrPacketDelay,omitempty" yaml:"rtrPacketDelay,omitempty" bson:"rtrPacketDelay,omitempty"`
 
 	MeasureFailure bool `json:"measureFailure,omitempty" yaml:"measureFailure,omitempty" bson:"measureFailure,omitempty"`
 

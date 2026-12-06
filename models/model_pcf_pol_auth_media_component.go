@@ -112,10 +112,10 @@ type Pcf_PolAuth_MediaComponent struct {
 	RsBw string `json:"rsBw,omitempty" yaml:"rsBw,omitempty" bson:"rsBw,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	SharingKeyDl int32 `json:"sharingKeyDl,omitempty" yaml:"sharingKeyDl,omitempty" bson:"sharingKeyDl,omitempty"`
+	SharingKeyDl uint32 `json:"sharingKeyDl,omitempty" yaml:"sharingKeyDl,omitempty" bson:"sharingKeyDl,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	SharingKeyUl int32 `json:"sharingKeyUl,omitempty" yaml:"sharingKeyUl,omitempty" bson:"sharingKeyUl,omitempty"`
+	SharingKeyUl uint32 `json:"sharingKeyUl,omitempty" yaml:"sharingKeyUl,omitempty" bson:"sharingKeyUl,omitempty"`
 
 	TsnQos *Pcf_PolAuth_TsnQosContainer `json:"tsnQos,omitempty" yaml:"tsnQos,omitempty" bson:"tsnQos,omitempty"`
 

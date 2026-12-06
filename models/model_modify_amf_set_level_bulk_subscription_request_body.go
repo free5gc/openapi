@@ -3,7 +3,6 @@
 package models
 
 import (
-	"github.com/free5gc/openapi/decode"
 	"github.com/free5gc/openapi/encode"
 )
 
@@ -20,5 +19,5 @@ func (o ModifyAMFSetLevelBulkSubscriptionRequestBody) MarshalJSON() ([]byte, err
 func (o *ModifyAMFSetLevelBulkSubscriptionRequestBody) UnmarshalJSON(
 	data []byte,
 ) error {
-	return decode.OneOf(data, o)
+	return unmarshalAmfUpdateBody(data, &o.AmfUpdateEventSubscriptions, &o.AmfUpdateEventOptions)
 }

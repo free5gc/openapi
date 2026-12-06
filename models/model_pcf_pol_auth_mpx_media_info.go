@@ -5,7 +5,7 @@ package models
 // Contains the (S)RTP Multiplexed Media Identification Information.
 type Pcf_PolAuth_MpxMediaInfo struct {
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	SsrcId int32 `json:"ssrcId,omitempty" yaml:"ssrcId,omitempty" bson:"ssrcId,omitempty"`
+	SsrcId uint32 `json:"ssrcId,omitempty" yaml:"ssrcId,omitempty" bson:"ssrcId,omitempty"`
 
 	PayloadType int32 `json:"payloadType,omitempty" yaml:"payloadType,omitempty" bson:"payloadType,omitempty"`
 

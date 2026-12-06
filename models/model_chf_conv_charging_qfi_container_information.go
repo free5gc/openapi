@@ -42,7 +42,7 @@ type Chf_ConvCharging_QFIContainerInformation struct {
 	Var3gppPSDataOffStatus Chf_ConvCharging_3GPPPSDataOffStatus `json:"3gppPSDataOffStatus,omitempty" yaml:"3gppPSDataOffStatus,omitempty" bson:"3gppPSDataOffStatus,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	Var3gppChargingId int32 `json:"3gppChargingId,omitempty" yaml:"3gppChargingId,omitempty" bson:"3gppChargingId,omitempty"`
+	Var3gppChargingId uint32 `json:"3gppChargingId,omitempty" yaml:"3gppChargingId,omitempty" bson:"3gppChargingId,omitempty"`
 
 	Diagnostics int32 `json:"diagnostics,omitempty" yaml:"diagnostics,omitempty" bson:"diagnostics,omitempty"`
 

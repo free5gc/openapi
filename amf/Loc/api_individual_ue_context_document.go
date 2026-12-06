@@ -149,7 +149,7 @@ func (a *IndividualUEContextDocumentApiService) CancelLocation(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -166,7 +166,7 @@ func (a *IndividualUEContextDocumentApiService) CancelLocation(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -183,7 +183,7 @@ func (a *IndividualUEContextDocumentApiService) CancelLocation(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -196,7 +196,7 @@ func (a *IndividualUEContextDocumentApiService) CancelLocation(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -209,7 +209,7 @@ func (a *IndividualUEContextDocumentApiService) CancelLocation(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -222,7 +222,7 @@ func (a *IndividualUEContextDocumentApiService) CancelLocation(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -235,7 +235,7 @@ func (a *IndividualUEContextDocumentApiService) CancelLocation(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -248,7 +248,7 @@ func (a *IndividualUEContextDocumentApiService) CancelLocation(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -261,7 +261,7 @@ func (a *IndividualUEContextDocumentApiService) CancelLocation(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -274,7 +274,7 @@ func (a *IndividualUEContextDocumentApiService) CancelLocation(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -287,7 +287,7 @@ func (a *IndividualUEContextDocumentApiService) CancelLocation(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -300,7 +300,7 @@ func (a *IndividualUEContextDocumentApiService) CancelLocation(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -313,7 +313,7 @@ func (a *IndividualUEContextDocumentApiService) CancelLocation(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -326,7 +326,7 @@ func (a *IndividualUEContextDocumentApiService) CancelLocation(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -476,7 +476,7 @@ func (a *IndividualUEContextDocumentApiService) ProvideLocationInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -493,7 +493,7 @@ func (a *IndividualUEContextDocumentApiService) ProvideLocationInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -510,7 +510,7 @@ func (a *IndividualUEContextDocumentApiService) ProvideLocationInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -523,7 +523,7 @@ func (a *IndividualUEContextDocumentApiService) ProvideLocationInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -536,7 +536,7 @@ func (a *IndividualUEContextDocumentApiService) ProvideLocationInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -549,7 +549,7 @@ func (a *IndividualUEContextDocumentApiService) ProvideLocationInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -562,7 +562,7 @@ func (a *IndividualUEContextDocumentApiService) ProvideLocationInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -575,7 +575,7 @@ func (a *IndividualUEContextDocumentApiService) ProvideLocationInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -588,7 +588,7 @@ func (a *IndividualUEContextDocumentApiService) ProvideLocationInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -601,7 +601,7 @@ func (a *IndividualUEContextDocumentApiService) ProvideLocationInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -614,7 +614,7 @@ func (a *IndividualUEContextDocumentApiService) ProvideLocationInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -627,7 +627,7 @@ func (a *IndividualUEContextDocumentApiService) ProvideLocationInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -640,7 +640,7 @@ func (a *IndividualUEContextDocumentApiService) ProvideLocationInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -793,7 +793,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -810,7 +810,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -827,7 +827,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -840,7 +840,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -853,7 +853,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -866,7 +866,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -881,7 +881,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.Amf_Loc_ProblemDetailsProvidePosInfo, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -894,7 +894,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -907,7 +907,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -920,7 +920,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -933,7 +933,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -946,7 +946,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -959,7 +959,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -972,7 +972,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -985,7 +985,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfo(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1111,7 +1111,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfoOnUELocati
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -1128,7 +1128,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfoOnUELocati
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -1145,7 +1145,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfoOnUELocati
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1158,7 +1158,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfoOnUELocati
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1171,7 +1171,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfoOnUELocati
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1184,7 +1184,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfoOnUELocati
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1197,7 +1197,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfoOnUELocati
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1210,7 +1210,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfoOnUELocati
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1223,7 +1223,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfoOnUELocati
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1236,7 +1236,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfoOnUELocati
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1249,7 +1249,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfoOnUELocati
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1262,7 +1262,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfoOnUELocati
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1275,7 +1275,7 @@ func (a *IndividualUEContextDocumentApiService) ProvidePositioningInfoOnUELocati
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError

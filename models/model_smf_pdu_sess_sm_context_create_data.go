@@ -73,7 +73,7 @@ type Smf_PDUSess_SmContextCreateData struct {
 
 	N1SmMsg *RefToBinaryData `json:"n1SmMsg,omitempty" yaml:"n1SmMsg,omitempty" bson:"n1SmMsg,omitempty"`
 
-	AnType *AccessType `json:"anType" yaml:"anType,omitempty" bson:"anType,omitempty"`
+	AnType AccessType `json:"anType,omitempty" yaml:"anType,omitempty" bson:"anType,omitempty"`
 
 	AdditionalAnType AccessType `json:"additionalAnType,omitempty" yaml:"additionalAnType,omitempty" bson:"additionalAnType,omitempty"`
 

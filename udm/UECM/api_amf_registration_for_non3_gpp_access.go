@@ -178,7 +178,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistration(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -191,7 +191,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistration(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -204,7 +204,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistration(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -217,7 +217,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistration(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -230,7 +230,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistration(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -243,7 +243,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistration(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -256,7 +256,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistration(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -269,7 +269,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistration(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -282,7 +282,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistration(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -295,7 +295,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistration(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -308,7 +308,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistration(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -431,7 +431,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDeregistr
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -448,7 +448,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDeregistr
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -465,7 +465,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDeregistr
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -478,7 +478,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDeregistr
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -491,7 +491,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDeregistr
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -504,7 +504,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDeregistr
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -517,7 +517,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDeregistr
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -530,7 +530,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDeregistr
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -543,7 +543,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDeregistr
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -556,7 +556,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDeregistr
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -569,7 +569,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDeregistr
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -582,7 +582,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDeregistr
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -595,7 +595,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDeregistr
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -718,7 +718,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationPcscfRest
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -735,7 +735,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationPcscfRest
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -752,7 +752,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationPcscfRest
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -765,7 +765,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationPcscfRest
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -778,7 +778,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationPcscfRest
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -791,7 +791,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationPcscfRest
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -804,7 +804,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationPcscfRest
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -817,7 +817,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationPcscfRest
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -830,7 +830,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationPcscfRest
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -843,7 +843,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationPcscfRest
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -856,7 +856,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationPcscfRest
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -869,7 +869,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationPcscfRest
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -882,7 +882,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationPcscfRest
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1005,7 +1005,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDataResto
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -1022,7 +1022,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDataResto
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -1039,7 +1039,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDataResto
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1052,7 +1052,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDataResto
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1065,7 +1065,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDataResto
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1078,7 +1078,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDataResto
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1091,7 +1091,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDataResto
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1104,7 +1104,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDataResto
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1117,7 +1117,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDataResto
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1130,7 +1130,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDataResto
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1143,7 +1143,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDataResto
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1156,7 +1156,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDataResto
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1169,7 +1169,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDataResto
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1182,7 +1182,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationDataResto
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1305,7 +1305,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationReauthNot
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -1322,7 +1322,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationReauthNot
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -1339,7 +1339,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationReauthNot
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1352,7 +1352,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationReauthNot
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1365,7 +1365,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationReauthNot
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1378,7 +1378,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationReauthNot
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1391,7 +1391,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationReauthNot
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1404,7 +1404,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationReauthNot
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1417,7 +1417,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationReauthNot
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1430,7 +1430,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationReauthNot
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1443,7 +1443,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationReauthNot
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1456,7 +1456,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationReauthNot
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1469,7 +1469,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationReauthNot
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1482,7 +1482,7 @@ func (a *AMFRegistrationForNon3GPPAccessApiService) Non3GppRegistrationReauthNot
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError

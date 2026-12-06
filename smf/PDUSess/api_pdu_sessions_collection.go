@@ -157,7 +157,7 @@ func (a *PDUSessionsCollectionApiService) PostPduSessions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -174,7 +174,7 @@ func (a *PDUSessionsCollectionApiService) PostPduSessions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -191,7 +191,7 @@ func (a *PDUSessionsCollectionApiService) PostPduSessions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.PostPduSessionsResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -204,7 +204,7 @@ func (a *PDUSessionsCollectionApiService) PostPduSessions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -217,7 +217,7 @@ func (a *PDUSessionsCollectionApiService) PostPduSessions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.PostPduSessionsResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -230,7 +230,7 @@ func (a *PDUSessionsCollectionApiService) PostPduSessions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.PostPduSessionsResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -243,7 +243,7 @@ func (a *PDUSessionsCollectionApiService) PostPduSessions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -256,7 +256,7 @@ func (a *PDUSessionsCollectionApiService) PostPduSessions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -269,7 +269,7 @@ func (a *PDUSessionsCollectionApiService) PostPduSessions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -282,7 +282,7 @@ func (a *PDUSessionsCollectionApiService) PostPduSessions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -295,7 +295,7 @@ func (a *PDUSessionsCollectionApiService) PostPduSessions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.PostPduSessionsResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -308,7 +308,7 @@ func (a *PDUSessionsCollectionApiService) PostPduSessions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -321,7 +321,7 @@ func (a *PDUSessionsCollectionApiService) PostPduSessions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.PostPduSessionsResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -334,7 +334,7 @@ func (a *PDUSessionsCollectionApiService) PostPduSessions(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.PostPduSessionsResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -457,7 +457,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatus(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -474,7 +474,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatus(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -491,7 +491,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatus(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -504,7 +504,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatus(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -517,7 +517,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatus(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -530,7 +530,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatus(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -543,7 +543,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatus(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -556,7 +556,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatus(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -569,7 +569,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatus(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -582,7 +582,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatus(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -595,7 +595,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatus(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -608,7 +608,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatus(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -731,7 +731,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatusIsfm(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -748,7 +748,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatusIsfm(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -765,7 +765,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatusIsfm(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -778,7 +778,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatusIsfm(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -791,7 +791,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatusIsfm(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -804,7 +804,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatusIsfm(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -817,7 +817,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatusIsfm(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -830,7 +830,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatusIsfm(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -843,7 +843,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatusIsfm(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -856,7 +856,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatusIsfm(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -869,7 +869,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatusIsfm(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -882,7 +882,7 @@ func (a *PDUSessionsCollectionApiService) NotifyStatusIsfm(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1022,7 +1022,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSession(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -1039,7 +1039,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSession(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -1056,7 +1056,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSession(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ModifyPduSessionResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1069,7 +1069,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSession(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ModifyPduSessionResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1082,7 +1082,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSession(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ModifyPduSessionResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1095,7 +1095,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSession(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ModifyPduSessionResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1108,7 +1108,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSession(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1121,7 +1121,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSession(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1134,7 +1134,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSession(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1147,7 +1147,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSession(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1160,7 +1160,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSession(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ModifyPduSessionResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1173,7 +1173,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSession(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1186,7 +1186,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSession(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ModifyPduSessionResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1199,7 +1199,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSession(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ModifyPduSessionResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1339,7 +1339,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSessionIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -1356,7 +1356,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSessionIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -1373,7 +1373,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSessionIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ModifyPduSessionResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1386,7 +1386,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSessionIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ModifyPduSessionResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1399,7 +1399,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSessionIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ModifyPduSessionResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1412,7 +1412,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSessionIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ModifyPduSessionResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1425,7 +1425,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSessionIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1438,7 +1438,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSessionIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1451,7 +1451,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSessionIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1464,7 +1464,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSessionIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1477,7 +1477,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSessionIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ModifyPduSessionResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1490,7 +1490,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSessionIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1503,7 +1503,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSessionIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ModifyPduSessionResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1516,7 +1516,7 @@ func (a *PDUSessionsCollectionApiService) ModifyPduSessionIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ModifyPduSessionResponse400, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1640,7 +1640,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -1657,7 +1657,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -1674,7 +1674,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1687,7 +1687,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1700,7 +1700,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1713,7 +1713,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1726,7 +1726,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1739,7 +1739,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1752,7 +1752,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1765,7 +1765,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1778,7 +1778,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1791,7 +1791,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1804,7 +1804,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1819,7 +1819,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtData(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.Smf_PDUSess_TransferMtDataError, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1943,7 +1943,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtDataIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -1960,7 +1960,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtDataIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -1977,7 +1977,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtDataIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1990,7 +1990,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtDataIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -2003,7 +2003,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtDataIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -2016,7 +2016,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtDataIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -2029,7 +2029,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtDataIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -2042,7 +2042,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtDataIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -2055,7 +2055,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtDataIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -2068,7 +2068,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtDataIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -2081,7 +2081,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtDataIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -2094,7 +2094,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtDataIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -2107,7 +2107,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtDataIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -2122,7 +2122,7 @@ func (a *PDUSessionsCollectionApiService) TransferMtDataIsmf(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.Smf_PDUSess_TransferMtDataError, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError

@@ -8,5 +8,5 @@ type Chf_ConvCharging_VariablePart struct {
 	VariablePartValue []string `json:"variablePartValue,omitempty" yaml:"variablePartValue,omitempty" bson:"variablePartValue,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	VariablePartOrder int32 `json:"variablePartOrder,omitempty" yaml:"variablePartOrder,omitempty" bson:"variablePartOrder,omitempty"`
+	VariablePartOrder uint32 `json:"variablePartOrder,omitempty" yaml:"variablePartOrder,omitempty" bson:"variablePartOrder,omitempty"`
 }

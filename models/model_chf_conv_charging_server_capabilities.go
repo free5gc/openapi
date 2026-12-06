@@ -3,9 +3,9 @@
 package models
 
 type Chf_ConvCharging_ServerCapabilities struct {
-	MandatoryCapability []int32 `json:"mandatoryCapability,omitempty" yaml:"mandatoryCapability,omitempty" bson:"mandatoryCapability,omitempty"`
+	MandatoryCapability []uint32 `json:"mandatoryCapability,omitempty" yaml:"mandatoryCapability,omitempty" bson:"mandatoryCapability,omitempty"`
 
-	OptionalCapability []int32 `json:"optionalCapability,omitempty" yaml:"optionalCapability,omitempty" bson:"optionalCapability,omitempty"`
+	OptionalCapability []uint32 `json:"optionalCapability,omitempty" yaml:"optionalCapability,omitempty" bson:"optionalCapability,omitempty"`
 
 	ServerName []string `json:"serverName,omitempty" yaml:"serverName,omitempty" bson:"serverName,omitempty"`
 }

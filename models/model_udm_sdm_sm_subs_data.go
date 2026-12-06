@@ -2,11 +2,6 @@
 
 package models
 
-import (
-	"github.com/free5gc/openapi/decode"
-	"github.com/free5gc/openapi/encode"
-)
-
 // Session Management Subscription Data
 type Udm_SDM_SmSubsData struct {
 	SharedSmSubsDataIds []string `json:"sharedSmSubsDataIds,omitempty" yaml:"sharedSmSubsDataIds,omitempty" bson:"sharedSmSubsDataIds,omitempty"`
@@ -14,10 +9,10 @@ type Udm_SDM_SmSubsData struct {
 	IndividualSmSubsData []Udm_SDM_SessionManagementSubscriptionData `json:"individualSmSubsData,omitempty" yaml:"individualSmSubsData,omitempty" bson:"individualSmSubsData,omitempty"`
 }
 
-func (o Udm_SDM_SmSubsData) MarshalJSON() ([]byte, error) { return encode.OneOf(&o) }
+func (o Udm_SDM_SmSubsData) MarshalJSON() ([]byte, error) { return marshalSmSubsData(o) }
 
 func (o *Udm_SDM_SmSubsData) UnmarshalJSON(
 	data []byte,
 ) error {
-	return decode.OneOf(data, o)
+	return unmarshalSmSubsData(data, o)
 }

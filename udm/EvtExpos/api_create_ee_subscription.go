@@ -164,7 +164,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscription(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -177,7 +177,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscription(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -192,7 +192,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscription(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.Udm_EvtExpos_EeSubscriptionError, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -207,7 +207,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscription(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.Udm_EvtExpos_EeSubscriptionError, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -220,7 +220,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscription(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -233,7 +233,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscription(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -246,7 +246,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscription(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -259,7 +259,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscription(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -272,7 +272,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscription(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -287,7 +287,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscription(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.Udm_EvtExpos_EeSubscriptionError, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -300,7 +300,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscription(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -313,7 +313,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscription(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -430,7 +430,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionEventOccurrenceNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -443,7 +443,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionEventOccurrenceNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -456,7 +456,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionEventOccurrenceNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -469,7 +469,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionEventOccurrenceNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -482,7 +482,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionEventOccurrenceNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -495,7 +495,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionEventOccurrenceNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -508,7 +508,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionEventOccurrenceNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -521,7 +521,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionEventOccurrenceNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -534,7 +534,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionEventOccurrenceNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -547,7 +547,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionEventOccurrenceNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -560,7 +560,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionEventOccurrenceNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -677,7 +677,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionMonitoringRevocatio
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -690,7 +690,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionMonitoringRevocatio
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -703,7 +703,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionMonitoringRevocatio
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -716,7 +716,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionMonitoringRevocatio
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -729,7 +729,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionMonitoringRevocatio
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -742,7 +742,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionMonitoringRevocatio
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -755,7 +755,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionMonitoringRevocatio
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -768,7 +768,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionMonitoringRevocatio
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -781,7 +781,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionMonitoringRevocatio
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -794,7 +794,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionMonitoringRevocatio
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -807,7 +807,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionMonitoringRevocatio
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -930,7 +930,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionDataRestorationNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -947,7 +947,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionDataRestorationNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		v.Var3gpp_Sbi_Target_Nf_Id = localVarHTTPResponse.Header.Get(
@@ -964,7 +964,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionDataRestorationNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -977,7 +977,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionDataRestorationNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -990,7 +990,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionDataRestorationNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1003,7 +1003,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionDataRestorationNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1016,7 +1016,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionDataRestorationNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1029,7 +1029,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionDataRestorationNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1042,7 +1042,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionDataRestorationNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1055,7 +1055,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionDataRestorationNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1068,7 +1068,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionDataRestorationNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1081,7 +1081,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionDataRestorationNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1094,7 +1094,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionDataRestorationNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1107,7 +1107,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionDataRestorationNoti
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1224,7 +1224,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionSubscriptionUpdateN
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1237,7 +1237,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionSubscriptionUpdateN
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1250,7 +1250,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionSubscriptionUpdateN
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1263,7 +1263,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionSubscriptionUpdateN
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1276,7 +1276,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionSubscriptionUpdateN
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1289,7 +1289,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionSubscriptionUpdateN
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1302,7 +1302,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionSubscriptionUpdateN
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1315,7 +1315,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionSubscriptionUpdateN
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1328,7 +1328,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionSubscriptionUpdateN
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1341,7 +1341,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionSubscriptionUpdateN
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -1354,7 +1354,7 @@ func (a *CreateEESubscriptionApiService) CreateEeSubscriptionSubscriptionUpdateN
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError

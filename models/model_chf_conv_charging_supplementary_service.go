@@ -12,7 +12,7 @@ type Chf_ConvCharging_SupplementaryService struct {
 	SupplementaryServiceMode Chf_ConvCharging_SupplementaryServiceMode `json:"supplementaryServiceMode,omitempty" yaml:"supplementaryServiceMode,omitempty" bson:"supplementaryServiceMode,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	NumberOfDiversions int32 `json:"numberOfDiversions,omitempty" yaml:"numberOfDiversions,omitempty" bson:"numberOfDiversions,omitempty"`
+	NumberOfDiversions uint32 `json:"numberOfDiversions,omitempty" yaml:"numberOfDiversions,omitempty" bson:"numberOfDiversions,omitempty"`
 
 	AssociatedPartyAddress string `json:"associatedPartyAddress,omitempty" yaml:"associatedPartyAddress,omitempty" bson:"associatedPartyAddress,omitempty"`
 
@@ -24,7 +24,7 @@ type Chf_ConvCharging_SupplementaryService struct {
 	ChangeTime *time.Time `json:"changeTime,omitempty" yaml:"changeTime,omitempty" bson:"changeTime,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	NumberOfParticipants int32 `json:"numberOfParticipants,omitempty" yaml:"numberOfParticipants,omitempty" bson:"numberOfParticipants,omitempty"`
+	NumberOfParticipants uint32 `json:"numberOfParticipants,omitempty" yaml:"numberOfParticipants,omitempty" bson:"numberOfParticipants,omitempty"`
 
 	CUGInformation string `json:"cUGInformation,omitempty" yaml:"cUGInformation,omitempty" bson:"cUGInformation,omitempty"`
 }

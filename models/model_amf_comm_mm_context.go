@@ -52,7 +52,7 @@ type Amf_Comm_MmContext struct {
 
 	TngfId *GlobalRanNodeId `json:"tngfId,omitempty" yaml:"tngfId,omitempty" bson:"tngfId,omitempty"`
 
-	AnN2ApId int32 `json:"anN2ApId,omitempty" yaml:"anN2ApId,omitempty" bson:"anN2ApId,omitempty"`
+	AnN2ApId *int64 `json:"anN2ApId,omitempty" yaml:"anN2ApId,omitempty" bson:"anN2ApId,omitempty"`
 
 	NssaaStatusList []NssaaStatus `json:"nssaaStatusList,omitempty" yaml:"nssaaStatusList,omitempty" bson:"nssaaStatusList,omitempty"`
 

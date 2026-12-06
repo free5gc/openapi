@@ -4,7 +4,7 @@ package models
 
 type Chf_ConvCharging_ReauthorizationDetails struct {
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	ServiceId int32 `json:"serviceId,omitempty" yaml:"serviceId,omitempty" bson:"serviceId,omitempty"`
+	ServiceId uint32 `json:"serviceId,omitempty" yaml:"serviceId,omitempty" bson:"serviceId,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
 	RatingGroup int32 `json:"ratingGroup,omitempty" yaml:"ratingGroup,omitempty" bson:"ratingGroup,omitempty"`

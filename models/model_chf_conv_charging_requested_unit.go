@@ -4,7 +4,7 @@ package models
 
 type Chf_ConvCharging_RequestedUnit struct {
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	Time int32 `json:"time,omitempty" yaml:"time,omitempty" bson:"time,omitempty"`
+	Time uint32 `json:"time,omitempty" yaml:"time,omitempty" bson:"time,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 64-bit integer.
 	TotalVolume uint64 `json:"totalVolume,omitempty" yaml:"totalVolume,omitempty" bson:"totalVolume,omitempty"`

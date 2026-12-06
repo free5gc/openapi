@@ -2,4 +2,9 @@
 
 package models
 
-type Chf_ConvCharging_EnhancedDiagnostics5G struct{}
+import "encoding/json"
+
+type Chf_ConvCharging_EnhancedDiagnostics5G struct {
+	// Raw holds the JSON value as received; see model_oneof_raw_json.go.
+	Raw json.RawMessage `json:"-" yaml:"-" bson:"-"`
+}

@@ -7,7 +7,7 @@ type Smf_EvtExpos_EventSubscription struct {
 	Event Smf_EvtExpos_SmfEvent `json:"event,omitempty" yaml:"event,omitempty" bson:"event,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 64-bit integer.
-	ReferenceId int32 `json:"referenceId,omitempty" yaml:"referenceId,omitempty" bson:"referenceId,omitempty"`
+	ReferenceId uint64 `json:"referenceId,omitempty" yaml:"referenceId,omitempty" bson:"referenceId,omitempty"`
 
 	DnaiChgType DnaiChangeType `json:"dnaiChgType,omitempty" yaml:"dnaiChgType,omitempty" bson:"dnaiChgType,omitempty"`
 
@@ -42,7 +42,7 @@ type Smf_EvtExpos_EventSubscription struct {
 	BundlingAllowed bool `json:"bundlingAllowed,omitempty" yaml:"bundlingAllowed,omitempty" bson:"bundlingAllowed,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	BundleId int32 `json:"bundleId,omitempty" yaml:"bundleId,omitempty" bson:"bundleId,omitempty"`
+	BundleId uint32 `json:"bundleId,omitempty" yaml:"bundleId,omitempty" bson:"bundleId,omitempty"`
 
 	// String providing an URI formatted according to RFC 3986.
 	BundledEventNotifyUri string `json:"bundledEventNotifyUri,omitempty" yaml:"bundledEventNotifyUri,omitempty" bson:"bundledEventNotifyUri,omitempty"`

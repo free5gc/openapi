@@ -17,11 +17,11 @@ type Upf_EvtExpos_VolumeMeasurement struct {
 	DlVolume string `json:"dlVolume,omitempty" yaml:"dlVolume,omitempty" bson:"dlVolume,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 64-bit integer.
-	TotalNbOfPackets int32 `json:"totalNbOfPackets,omitempty" yaml:"totalNbOfPackets,omitempty" bson:"totalNbOfPackets,omitempty"`
+	TotalNbOfPackets uint64 `json:"totalNbOfPackets,omitempty" yaml:"totalNbOfPackets,omitempty" bson:"totalNbOfPackets,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 64-bit integer.
-	UlNbOfPackets int32 `json:"ulNbOfPackets,omitempty" yaml:"ulNbOfPackets,omitempty" bson:"ulNbOfPackets,omitempty"`
+	UlNbOfPackets uint64 `json:"ulNbOfPackets,omitempty" yaml:"ulNbOfPackets,omitempty" bson:"ulNbOfPackets,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 64-bit integer.
-	DlNbOfPackets int32 `json:"dlNbOfPackets,omitempty" yaml:"dlNbOfPackets,omitempty" bson:"dlNbOfPackets,omitempty"`
+	DlNbOfPackets uint64 `json:"dlNbOfPackets,omitempty" yaml:"dlNbOfPackets,omitempty" bson:"dlNbOfPackets,omitempty"`
 }

@@ -8,5 +8,5 @@ type Pcf_PolAuth_RttFlowReference struct {
 	FlowDir Pcf_SMPolCtrl_FlowDirection `json:"flowDir,omitempty" yaml:"flowDir,omitempty" bson:"flowDir,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	SharedKey int32 `json:"sharedKey,omitempty" yaml:"sharedKey,omitempty" bson:"sharedKey,omitempty"`
+	SharedKey uint32 `json:"sharedKey,omitempty" yaml:"sharedKey,omitempty" bson:"sharedKey,omitempty"`
 }

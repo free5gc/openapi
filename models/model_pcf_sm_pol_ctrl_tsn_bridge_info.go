@@ -5,7 +5,7 @@ package models
 // Contains parameters that describe and identify the TSC user plane node.
 type Pcf_SMPolCtrl_TsnBridgeInfo struct {
 	// Integer where the allowed values correspond to the value range of an unsigned 64-bit integer.
-	BridgeId int32 `json:"bridgeId,omitempty" yaml:"bridgeId,omitempty" bson:"bridgeId,omitempty"`
+	BridgeId uint64 `json:"bridgeId,omitempty" yaml:"bridgeId,omitempty" bson:"bridgeId,omitempty"`
 
 	// String identifying a MAC address formatted in the hexadecimal notation according to clause
 	// 1.1 and clause 2.1 of RFC 7042.
@@ -21,5 +21,5 @@ type Pcf_SMPolCtrl_TsnBridgeInfo struct {
 	MtuIpv4 int32 `json:"mtuIpv4,omitempty" yaml:"mtuIpv4,omitempty" bson:"mtuIpv4,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	MtuIpv6 int32 `json:"mtuIpv6,omitempty" yaml:"mtuIpv6,omitempty" bson:"mtuIpv6,omitempty"`
+	MtuIpv6 uint32 `json:"mtuIpv6,omitempty" yaml:"mtuIpv6,omitempty" bson:"mtuIpv6,omitempty"`
 }

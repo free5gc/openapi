@@ -17,8 +17,8 @@ type Chf_OfflineOnlyCharging_Trigger struct {
 	VolumeLimit64 uint64 `json:"volumeLimit64,omitempty" yaml:"volumeLimit64,omitempty" bson:"volumeLimit64,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	EventLimit int32 `json:"eventLimit,omitempty" yaml:"eventLimit,omitempty" bson:"eventLimit,omitempty"`
+	EventLimit uint32 `json:"eventLimit,omitempty" yaml:"eventLimit,omitempty" bson:"eventLimit,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	MaxNumberOfccc int32 `json:"maxNumberOfccc,omitempty" yaml:"maxNumberOfccc,omitempty" bson:"maxNumberOfccc,omitempty"`
+	MaxNumberOfccc uint32 `json:"maxNumberOfccc,omitempty" yaml:"maxNumberOfccc,omitempty" bson:"maxNumberOfccc,omitempty"`
 }

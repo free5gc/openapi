@@ -2,4 +2,9 @@
 
 package models
 
-type Udm_UEAU_HssAuthenticationVectors struct{}
+import "encoding/json"
+
+type Udm_UEAU_HssAuthenticationVectors struct {
+	// Raw holds the JSON value as received; see model_oneof_raw_json.go.
+	Raw json.RawMessage `json:"-" yaml:"-" bson:"-"`
+}

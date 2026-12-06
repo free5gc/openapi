@@ -36,7 +36,7 @@ type Amf_EvtExpos_AmfEventReport struct {
 	AreaList []Amf_EvtExpos_AmfEventArea `json:"areaList,omitempty" yaml:"areaList,omitempty" bson:"areaList,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 64-bit integer.
-	RefId int32 `json:"refId,omitempty" yaml:"refId,omitempty" bson:"refId,omitempty"`
+	RefId uint64 `json:"refId,omitempty" yaml:"refId,omitempty" bson:"refId,omitempty"`
 
 	// String identifying a Gpsi shall contain either an External Id or an MSISDN.  It shall be
 	// formatted as follows -External Identifier= \"extid-'extid', where 'extid'  shall be formatted

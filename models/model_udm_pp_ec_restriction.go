@@ -7,7 +7,7 @@ type Udm_PP_EcRestriction struct {
 	AfInstanceId string `json:"afInstanceId,omitempty" yaml:"afInstanceId,omitempty" bson:"afInstanceId,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 64-bit integer.
-	ReferenceId int32 `json:"referenceId,omitempty" yaml:"referenceId,omitempty" bson:"referenceId,omitempty"`
+	ReferenceId uint64 `json:"referenceId,omitempty" yaml:"referenceId,omitempty" bson:"referenceId,omitempty"`
 
 	PlmnEcInfos []Udm_PP_PlmnEcInfo `json:"plmnEcInfos,omitempty" yaml:"plmnEcInfos,omitempty" bson:"plmnEcInfos,omitempty"`
 

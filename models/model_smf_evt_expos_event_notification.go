@@ -11,7 +11,7 @@ type Smf_EvtExpos_EventNotification struct {
 	Event Smf_EvtExpos_SmfEvent `json:"event,omitempty" yaml:"event,omitempty" bson:"event,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 64-bit integer.
-	ReferenceId int32 `json:"referenceId,omitempty" yaml:"referenceId,omitempty" bson:"referenceId,omitempty"`
+	ReferenceId uint64 `json:"referenceId,omitempty" yaml:"referenceId,omitempty" bson:"referenceId,omitempty"`
 
 	// string with format 'date-time' as defined in OpenAPI.
 	TimeStamp *time.Time `json:"timeStamp,omitempty" yaml:"timeStamp,omitempty" bson:"timeStamp,omitempty"`

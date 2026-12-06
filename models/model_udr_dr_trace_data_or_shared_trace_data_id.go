@@ -50,4 +50,8 @@ type Udr_DR_TraceDataOrSharedTraceDataId struct {
 	InterfaceList string `json:"interfaceList,omitempty" yaml:"interfaceList,omitempty" bson:"interfaceList,omitempty"`
 
 	JobType JobType `json:"jobType,omitempty" yaml:"jobType,omitempty" bson:"jobType,omitempty"`
+
+	// SharedTraceDataId holds the SharedDataId string branch of the oneOf. When it is set, the
+	// value is encoded as that string and the TraceData fields are ignored.
+	SharedTraceDataId string `json:"-" yaml:"-" bson:"-"`
 }

@@ -37,7 +37,7 @@ type Chf_ConvCharging_MMSChargingInformation struct {
 	MessageType string `json:"messageType,omitempty" yaml:"messageType,omitempty" bson:"messageType,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	MessageSize int32 `json:"messageSize,omitempty" yaml:"messageSize,omitempty" bson:"messageSize,omitempty"`
+	MessageSize uint32 `json:"messageSize,omitempty" yaml:"messageSize,omitempty" bson:"messageSize,omitempty"`
 
 	MessageClass string `json:"messageClass,omitempty" yaml:"messageClass,omitempty" bson:"messageClass,omitempty"`
 

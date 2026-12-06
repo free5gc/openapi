@@ -235,7 +235,7 @@ func (a *SubscriptionsCollectionApiService) CreateIndividualSubcriptionRestorati
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		apiError.ErrorModel = v
@@ -249,7 +249,7 @@ func (a *SubscriptionsCollectionApiService) CreateIndividualSubcriptionRestorati
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.RedirectResponse, localVarHTTPResponse.StatusCode)
 		}
 		v.Location = localVarHTTPResponse.Header.Get("Location")
 		apiError.ErrorModel = v
@@ -263,7 +263,7 @@ func (a *SubscriptionsCollectionApiService) CreateIndividualSubcriptionRestorati
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError

@@ -147,7 +147,7 @@ func (a *DefaultApiService) OfflinechargingdataOfflineChargingDataRefReleasePost
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -160,7 +160,7 @@ func (a *DefaultApiService) OfflinechargingdataOfflineChargingDataRefReleasePost
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -173,7 +173,7 @@ func (a *DefaultApiService) OfflinechargingdataOfflineChargingDataRefReleasePost
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -186,7 +186,7 @@ func (a *DefaultApiService) OfflinechargingdataOfflineChargingDataRefReleasePost
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -199,7 +199,7 @@ func (a *DefaultApiService) OfflinechargingdataOfflineChargingDataRefReleasePost
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -212,7 +212,7 @@ func (a *DefaultApiService) OfflinechargingdataOfflineChargingDataRefReleasePost
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -225,7 +225,7 @@ func (a *DefaultApiService) OfflinechargingdataOfflineChargingDataRefReleasePost
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -374,7 +374,7 @@ func (a *DefaultApiService) OfflinechargingdataOfflineChargingDataRefUpdatePost(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -387,7 +387,7 @@ func (a *DefaultApiService) OfflinechargingdataOfflineChargingDataRefUpdatePost(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -400,7 +400,7 @@ func (a *DefaultApiService) OfflinechargingdataOfflineChargingDataRefUpdatePost(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -413,7 +413,7 @@ func (a *DefaultApiService) OfflinechargingdataOfflineChargingDataRefUpdatePost(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -426,7 +426,7 @@ func (a *DefaultApiService) OfflinechargingdataOfflineChargingDataRefUpdatePost(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -439,7 +439,7 @@ func (a *DefaultApiService) OfflinechargingdataOfflineChargingDataRefUpdatePost(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -452,7 +452,7 @@ func (a *DefaultApiService) OfflinechargingdataOfflineChargingDataRefUpdatePost(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -465,7 +465,7 @@ func (a *DefaultApiService) OfflinechargingdataOfflineChargingDataRefUpdatePost(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -478,7 +478,7 @@ func (a *DefaultApiService) OfflinechargingdataOfflineChargingDataRefUpdatePost(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -507,6 +507,7 @@ func (r *OfflinechargingdataPostRequest) SetRequestBody(
 }
 
 type OfflinechargingdataPostResponse struct {
+	Location                                     string
 	Chf_OfflineOnlyCharging_ChargingDataResponse *models.Chf_OfflineOnlyCharging_ChargingDataResponse
 }
 
@@ -604,6 +605,9 @@ func (a *DefaultApiService) OfflinechargingdataPost(
 		if err != nil {
 			return nil, err
 		}
+		localVarReturnValue.Location = localVarHTTPResponse.Header.Get(
+			"Location",
+		)
 		return &localVarReturnValue, nil
 	case 400:
 		var v OfflinechargingdataPostError
@@ -614,7 +618,7 @@ func (a *DefaultApiService) OfflinechargingdataPost(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -627,7 +631,7 @@ func (a *DefaultApiService) OfflinechargingdataPost(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -640,7 +644,7 @@ func (a *DefaultApiService) OfflinechargingdataPost(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -653,7 +657,7 @@ func (a *DefaultApiService) OfflinechargingdataPost(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -666,7 +670,7 @@ func (a *DefaultApiService) OfflinechargingdataPost(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -679,7 +683,7 @@ func (a *DefaultApiService) OfflinechargingdataPost(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -692,7 +696,7 @@ func (a *DefaultApiService) OfflinechargingdataPost(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -705,7 +709,7 @@ func (a *DefaultApiService) OfflinechargingdataPost(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError
@@ -718,7 +722,7 @@ func (a *DefaultApiService) OfflinechargingdataPost(
 			localVarHTTPResponse.Header.Get("Content-Type"),
 		)
 		if err != nil {
-			return nil, err
+			openapi.UndecodableErrorBody(v.ProblemDetails, localVarHTTPResponse.StatusCode)
 		}
 		apiError.ErrorModel = v
 		return nil, apiError

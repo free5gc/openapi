@@ -5,7 +5,7 @@ package models
 // Contains the access network charging identifier for the PCC rule(s) or for the whole PDU session.
 type Pcf_SMPolCtrl_AccNetChId struct {
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	AccNetChaIdValue int32 `json:"accNetChaIdValue,omitempty" yaml:"accNetChaIdValue,omitempty" bson:"accNetChaIdValue,omitempty"`
+	AccNetChaIdValue uint32 `json:"accNetChaIdValue,omitempty" yaml:"accNetChaIdValue,omitempty" bson:"accNetChaIdValue,omitempty"`
 
 	// A character string containing the access network charging id.
 	AccNetChargId string `json:"accNetChargId,omitempty" yaml:"accNetChargId,omitempty" bson:"accNetChargId,omitempty"`

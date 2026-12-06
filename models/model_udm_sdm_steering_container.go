@@ -2,5 +2,10 @@
 
 package models
 
+import "encoding/json"
+
 // Contains Steering Info or a secured packet
-type Udm_SDM_SteeringContainer struct{}
+type Udm_SDM_SteeringContainer struct {
+	// Raw holds the JSON value as received; see model_oneof_raw_json.go.
+	Raw json.RawMessage `json:"-" yaml:"-" bson:"-"`
+}

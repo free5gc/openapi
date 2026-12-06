@@ -70,7 +70,7 @@ type Chf_ConvCharging_PDUSessionInformation struct {
 	RedundantTransmissionType Chf_ConvCharging_RedundantTransmissionType `json:"redundantTransmissionType,omitempty" yaml:"redundantTransmissionType,omitempty" bson:"redundantTransmissionType,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	PDUSessionPairID int32 `json:"pDUSessionPairID,omitempty" yaml:"pDUSessionPairID,omitempty" bson:"pDUSessionPairID,omitempty"`
+	PDUSessionPairID uint32 `json:"pDUSessionPairID,omitempty" yaml:"pDUSessionPairID,omitempty" bson:"pDUSessionPairID,omitempty"`
 
 	CpCIoTOptimisationIndicator bool `json:"cpCIoTOptimisationIndicator,omitempty" yaml:"cpCIoTOptimisationIndicator,omitempty" bson:"cpCIoTOptimisationIndicator,omitempty"`
 

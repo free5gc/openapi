@@ -9,7 +9,7 @@ type Amf_EvtExpos_AmfEventSubscriptionInfo struct {
 
 	NotifyCorrelationId string `json:"notifyCorrelationId,omitempty" yaml:"notifyCorrelationId,omitempty" bson:"notifyCorrelationId,omitempty"`
 
-	RefIdList []int32 `json:"refIdList,omitempty" yaml:"refIdList,omitempty" bson:"refIdList,omitempty"`
+	RefIdList []uint64 `json:"refIdList,omitempty" yaml:"refIdList,omitempty" bson:"refIdList,omitempty"`
 
 	// String providing an URI formatted according to RFC 3986.
 	OldSubId string `json:"oldSubId,omitempty" yaml:"oldSubId,omitempty" bson:"oldSubId,omitempty"`

@@ -18,7 +18,7 @@ type Udm_SDM_SessionManagementSubscriptionData struct {
 	// Identifier of shared data
 	SharedDnnConfigurationsId string `json:"sharedDnnConfigurationsId,omitempty" yaml:"sharedDnnConfigurationsId,omitempty" bson:"sharedDnnConfigurationsId,omitempty"`
 
-	OdbPacketServices *OdbPacketServices `json:"odbPacketServices,omitempty" yaml:"odbPacketServices,omitempty" bson:"odbPacketServices,omitempty"`
+	OdbPacketServices OdbPacketServices `json:"odbPacketServices,omitempty" yaml:"odbPacketServices,omitempty" bson:"odbPacketServices,omitempty"`
 
 	// A map (list of key-value pairs where dnn serves as key) of odbExemptedDnnInfo
 	OdbExemptedDnnData map[string]Udm_SDM_OdbExemptedDnnInfo `json:"odbExemptedDnnData,omitempty" yaml:"odbExemptedDnnData,omitempty" bson:"odbExemptedDnnData,omitempty"`

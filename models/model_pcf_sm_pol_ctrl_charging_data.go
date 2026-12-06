@@ -27,7 +27,7 @@ type Pcf_SMPolCtrl_ChargingData struct {
 	ReportingLevel Pcf_SMPolCtrl_ReportingLevel `json:"reportingLevel,omitempty" yaml:"reportingLevel,omitempty" bson:"reportingLevel,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	ServiceId int32 `json:"serviceId,omitempty" yaml:"serviceId,omitempty" bson:"serviceId,omitempty"`
+	ServiceId uint32 `json:"serviceId,omitempty" yaml:"serviceId,omitempty" bson:"serviceId,omitempty"`
 
 	// Indicates the sponsor identity.
 	SponsorId string `json:"sponsorId,omitempty" yaml:"sponsorId,omitempty" bson:"sponsorId,omitempty"`
@@ -36,7 +36,7 @@ type Pcf_SMPolCtrl_ChargingData struct {
 	AppSvcProvId string `json:"appSvcProvId,omitempty" yaml:"appSvcProvId,omitempty" bson:"appSvcProvId,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	AfChargingIdentifier int32 `json:"afChargingIdentifier,omitempty" yaml:"afChargingIdentifier,omitempty" bson:"afChargingIdentifier,omitempty"`
+	AfChargingIdentifier uint32 `json:"afChargingIdentifier,omitempty" yaml:"afChargingIdentifier,omitempty" bson:"afChargingIdentifier,omitempty"`
 
 	// Application provided charging identifier allowing correlation of charging information.
 	AfChargId string `json:"afChargId,omitempty" yaml:"afChargId,omitempty" bson:"afChargId,omitempty"`

@@ -11,4 +11,24 @@ type Nrf_NFMgmt_SelectionConditions struct {
 	And []Nrf_NFMgmt_SelectionConditions `json:"and,omitempty" yaml:"and,omitempty" bson:"and,omitempty"`
 
 	Or []Nrf_NFMgmt_SelectionConditions `json:"or,omitempty" yaml:"or,omitempty" bson:"or,omitempty"`
+
+	ConsumerNfTypes []Nrf_NFMgmt_NFType `json:"consumerNfTypes,omitempty" yaml:"consumerNfTypes,omitempty" bson:"consumerNfTypes,omitempty"`
+
+	ServiceFeature int32 `json:"serviceFeature,omitempty" yaml:"serviceFeature,omitempty" bson:"serviceFeature,omitempty"`
+
+	VsServiceFeature int32 `json:"vsServiceFeature,omitempty" yaml:"vsServiceFeature,omitempty" bson:"vsServiceFeature,omitempty"`
+
+	SupiRangeList []Nrf_NFMgmt_SupiRange `json:"supiRangeList,omitempty" yaml:"supiRangeList,omitempty" bson:"supiRangeList,omitempty"`
+
+	GpsiRangeList []Nrf_NFMgmt_IdentityRange `json:"gpsiRangeList,omitempty" yaml:"gpsiRangeList,omitempty" bson:"gpsiRangeList,omitempty"`
+
+	ImpuRangeList []Nrf_NFMgmt_IdentityRange `json:"impuRangeList,omitempty" yaml:"impuRangeList,omitempty" bson:"impuRangeList,omitempty"`
+
+	ImpiRangeList []Nrf_NFMgmt_IdentityRange `json:"impiRangeList,omitempty" yaml:"impiRangeList,omitempty" bson:"impiRangeList,omitempty"`
+
+	PeiList []string `json:"peiList,omitempty" yaml:"peiList,omitempty" bson:"peiList,omitempty"`
+
+	TaiRangeList []Nrf_NFMgmt_TaiRange `json:"taiRangeList,omitempty" yaml:"taiRangeList,omitempty" bson:"taiRangeList,omitempty"`
+
+	DnnList []string `json:"dnnList,omitempty" yaml:"dnnList,omitempty" bson:"dnnList,omitempty"`
 }

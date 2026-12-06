@@ -7,5 +7,5 @@ type Lmf_Broadcast_CipheringSetReport struct {
 	// Ciphering Data Set Identifier.
 	CipheringSetID int32 `json:"cipheringSetID,omitempty" yaml:"cipheringSetID,omitempty" bson:"cipheringSetID,omitempty"`
 
-	StorageOutcome *Lmf_Broadcast_StorageOutcome `json:"storageOutcome,omitempty" yaml:"storageOutcome,omitempty" bson:"storageOutcome,omitempty"`
+	StorageOutcome Lmf_Broadcast_StorageOutcome `json:"storageOutcome,omitempty" yaml:"storageOutcome,omitempty" bson:"storageOutcome,omitempty"`
 }

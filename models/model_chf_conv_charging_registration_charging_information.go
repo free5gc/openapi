@@ -42,9 +42,9 @@ type Chf_ConvCharging_RegistrationChargingInformation struct {
 
 	AlternativeNSSAIMap []Chf_ConvCharging_AlternativeNSSAIMap `json:"alternativeNSSAIMap,omitempty" yaml:"alternativeNSSAIMap,omitempty" bson:"alternativeNSSAIMap,omitempty"`
 
-	AmfUeNgapId int32 `json:"amfUeNgapId,omitempty" yaml:"amfUeNgapId,omitempty" bson:"amfUeNgapId,omitempty"`
+	AmfUeNgapId int64 `json:"amfUeNgapId,omitempty" yaml:"amfUeNgapId,omitempty" bson:"amfUeNgapId,omitempty"`
 
-	RanUeNgapId int32 `json:"ranUeNgapId,omitempty" yaml:"ranUeNgapId,omitempty" bson:"ranUeNgapId,omitempty"`
+	RanUeNgapId int64 `json:"ranUeNgapId,omitempty" yaml:"ranUeNgapId,omitempty" bson:"ranUeNgapId,omitempty"`
 
 	RanNodeId *GlobalRanNodeId `json:"ranNodeId,omitempty" yaml:"ranNodeId,omitempty" bson:"ranNodeId,omitempty"`
 

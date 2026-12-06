@@ -107,11 +107,11 @@ type Pcf_PolAuth_MediaComponentRm struct {
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer
 	// with the OpenAPI 'nullable: true' property.
-	SharingKeyDl int32 `json:"sharingKeyDl,omitempty" yaml:"sharingKeyDl,omitempty" bson:"sharingKeyDl,omitempty"`
+	SharingKeyDl uint32 `json:"sharingKeyDl,omitempty" yaml:"sharingKeyDl,omitempty" bson:"sharingKeyDl,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer
 	// with the OpenAPI 'nullable: true' property.
-	SharingKeyUl int32 `json:"sharingKeyUl,omitempty" yaml:"sharingKeyUl,omitempty" bson:"sharingKeyUl,omitempty"`
+	SharingKeyUl uint32 `json:"sharingKeyUl,omitempty" yaml:"sharingKeyUl,omitempty" bson:"sharingKeyUl,omitempty"`
 
 	TsnQos *Pcf_PolAuth_TsnQosContainerRm `json:"tsnQos,omitempty" yaml:"tsnQos,omitempty" bson:"tsnQos,omitempty"`
 

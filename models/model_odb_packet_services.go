@@ -2,6 +2,11 @@
 
 package models
 
-// The enumeration OdbPacketServices defines the Barring of Packet Oriented Services. See 3GPP TS
-// 23.015 for further description. It shall comply with the provisions defined in table 5.7.3.2-1
-type OdbPacketServices struct{}
+type OdbPacketServices string
+
+// List of OdbPacketServices
+const (
+	OdbPacketServices_ALL_PACKET_SERVICES    OdbPacketServices = "ALL_PACKET_SERVICES"    // #nosec G101
+	OdbPacketServices_ROAMER_ACCESS_HPLMN_AP OdbPacketServices = "ROAMER_ACCESS_HPLMN_AP" // #nosec G101
+	OdbPacketServices_ROAMER_ACCESS_VPLMN_AP OdbPacketServices = "ROAMER_ACCESS_VPLMN_AP" // #nosec G101
+)

@@ -2,5 +2,10 @@
 
 package models
 
+import "encoding/json"
+
 // Contains the information sent to UE.
-type Ausf_SoRProt_SteeringContainer struct{}
+type Ausf_SoRProt_SteeringContainer struct {
+	// Raw holds the JSON value as received; see model_oneof_raw_json.go.
+	Raw json.RawMessage `json:"-" yaml:"-" bson:"-"`
+}

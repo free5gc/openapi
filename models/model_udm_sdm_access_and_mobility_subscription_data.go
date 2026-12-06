@@ -80,7 +80,7 @@ type Udm_SDM_AccessAndMobilitySubscriptionData struct {
 
 	SharedAmDataIds []string `json:"sharedAmDataIds,omitempty" yaml:"sharedAmDataIds,omitempty" bson:"sharedAmDataIds,omitempty"`
 
-	OdbPacketServices *OdbPacketServices `json:"odbPacketServices,omitempty" yaml:"odbPacketServices,omitempty" bson:"odbPacketServices,omitempty"`
+	OdbPacketServices OdbPacketServices `json:"odbPacketServices,omitempty" yaml:"odbPacketServices,omitempty" bson:"odbPacketServices,omitempty"`
 
 	// A map (list of key-value pairs where dnn serves as key) of odbExemptedDnnInfo
 	OdbExemptedDnnData map[string]Udm_SDM_OdbExemptedDnnInfo `json:"odbExemptedDnnData,omitempty" yaml:"odbExemptedDnnData,omitempty" bson:"odbExemptedDnnData,omitempty"`

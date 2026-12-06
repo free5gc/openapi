@@ -2,5 +2,10 @@
 
 package models
 
-// Indicates availability of ciphering key data at an LMF.
-type Lmf_Broadcast_DataAvailability struct{}
+type Lmf_Broadcast_DataAvailability string
+
+// List of Lmf_Broadcast_DataAvailability
+const (
+	Lmf_Broadcast_DataAvailability_AVAILABLE     Lmf_Broadcast_DataAvailability = "CIPHERING_KEY_DATA_AVAILABLE"     // #nosec G101
+	Lmf_Broadcast_DataAvailability_NOT_AVAILABLE Lmf_Broadcast_DataAvailability = "CIPHERING_KEY_DATA_NOT_AVAILABLE" // #nosec G101
+)

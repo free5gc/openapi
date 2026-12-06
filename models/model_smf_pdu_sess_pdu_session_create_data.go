@@ -89,7 +89,7 @@ type Smf_PDUSess_PduSessionCreateData struct {
 
 	AdditionalCnTunnelInfo *Smf_PDUSess_TunnelInfo `json:"additionalCnTunnelInfo,omitempty" yaml:"additionalCnTunnelInfo,omitempty" bson:"additionalCnTunnelInfo,omitempty"`
 
-	AnType *AccessType `json:"anType" yaml:"anType,omitempty" bson:"anType,omitempty"`
+	AnType AccessType `json:"anType,omitempty" yaml:"anType,omitempty" bson:"anType,omitempty"`
 
 	AdditionalAnType AccessType `json:"additionalAnType,omitempty" yaml:"additionalAnType,omitempty" bson:"additionalAnType,omitempty"`
 

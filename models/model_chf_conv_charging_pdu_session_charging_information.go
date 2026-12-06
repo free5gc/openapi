@@ -14,7 +14,7 @@ type Chf_ConvCharging_PDUSessionChargingInformation struct {
 	SMFchargingId string `json:"sMFchargingId,omitempty" yaml:"sMFchargingId,omitempty" bson:"sMFchargingId,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	HomeProvidedChargingId int32 `json:"homeProvidedChargingId,omitempty" yaml:"homeProvidedChargingId,omitempty" bson:"homeProvidedChargingId,omitempty"`
+	HomeProvidedChargingId uint32 `json:"homeProvidedChargingId,omitempty" yaml:"homeProvidedChargingId,omitempty" bson:"homeProvidedChargingId,omitempty"`
 
 	// String based Charging ID
 	SMFHomeProvidedChargingId string `json:"sMFHomeProvidedChargingId,omitempty" yaml:"sMFHomeProvidedChargingId,omitempty" bson:"sMFHomeProvidedChargingId,omitempty"`

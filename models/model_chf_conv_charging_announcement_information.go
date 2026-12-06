@@ -4,7 +4,7 @@ package models
 
 type Chf_ConvCharging_AnnouncementInformation struct {
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	AnnouncementIdentifier int32 `json:"announcementIdentifier,omitempty" yaml:"announcementIdentifier,omitempty" bson:"announcementIdentifier,omitempty"`
+	AnnouncementIdentifier uint32 `json:"announcementIdentifier,omitempty" yaml:"announcementIdentifier,omitempty" bson:"announcementIdentifier,omitempty"`
 
 	// String providing an URI formatted according to RFC 3986.
 	AnnouncementReference string `json:"announcementReference,omitempty" yaml:"announcementReference,omitempty" bson:"announcementReference,omitempty"`
@@ -17,7 +17,7 @@ type Chf_ConvCharging_AnnouncementInformation struct {
 	QuotaConsumptionIndicator Chf_ConvCharging_QuotaConsumptionIndicator `json:"quotaConsumptionIndicator,omitempty" yaml:"quotaConsumptionIndicator,omitempty" bson:"quotaConsumptionIndicator,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	AnnouncementPriority int32 `json:"announcementPriority,omitempty" yaml:"announcementPriority,omitempty" bson:"announcementPriority,omitempty"`
+	AnnouncementPriority uint32 `json:"announcementPriority,omitempty" yaml:"announcementPriority,omitempty" bson:"announcementPriority,omitempty"`
 
 	PlayToParty Chf_ConvCharging_PlayToParty `json:"playToParty,omitempty" yaml:"playToParty,omitempty" bson:"playToParty,omitempty"`
 

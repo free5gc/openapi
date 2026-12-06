@@ -11,7 +11,7 @@ type Udm_PP_PpDataEntry struct {
 	CommunicationCharacteristics *Udm_PP_CommunicationCharacteristicsAF `json:"communicationCharacteristics,omitempty" yaml:"communicationCharacteristics,omitempty" bson:"communicationCharacteristics,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 64-bit integer.
-	ReferenceId int32 `json:"referenceId,omitempty" yaml:"referenceId,omitempty" bson:"referenceId,omitempty"`
+	ReferenceId uint64 `json:"referenceId,omitempty" yaml:"referenceId,omitempty" bson:"referenceId,omitempty"`
 
 	// string with format 'date-time' as defined in OpenAPI.
 	ValidityTime *time.Time `json:"validityTime,omitempty" yaml:"validityTime,omitempty" bson:"validityTime,omitempty"`

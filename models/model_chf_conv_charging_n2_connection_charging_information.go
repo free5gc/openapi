@@ -21,9 +21,9 @@ type Chf_ConvCharging_N2ConnectionChargingInformation struct {
 
 	RATType RatType `json:"rATType,omitempty" yaml:"rATType,omitempty" bson:"rATType,omitempty"`
 
-	AmfUeNgapId int32 `json:"amfUeNgapId,omitempty" yaml:"amfUeNgapId,omitempty" bson:"amfUeNgapId,omitempty"`
+	AmfUeNgapId int64 `json:"amfUeNgapId,omitempty" yaml:"amfUeNgapId,omitempty" bson:"amfUeNgapId,omitempty"`
 
-	RanUeNgapId int32 `json:"ranUeNgapId,omitempty" yaml:"ranUeNgapId,omitempty" bson:"ranUeNgapId,omitempty"`
+	RanUeNgapId int64 `json:"ranUeNgapId,omitempty" yaml:"ranUeNgapId,omitempty" bson:"ranUeNgapId,omitempty"`
 
 	RanNodeId *GlobalRanNodeId `json:"ranNodeId,omitempty" yaml:"ranNodeId,omitempty" bson:"ranNodeId,omitempty"`
 

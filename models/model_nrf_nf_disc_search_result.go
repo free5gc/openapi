@@ -13,7 +13,7 @@ type Nrf_NFDisc_SearchResult struct {
 	SearchId string `json:"searchId,omitempty" yaml:"searchId,omitempty" bson:"searchId,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	NumNfInstComplete int32 `json:"numNfInstComplete,omitempty" yaml:"numNfInstComplete,omitempty" bson:"numNfInstComplete,omitempty"`
+	NumNfInstComplete uint32 `json:"numNfInstComplete,omitempty" yaml:"numNfInstComplete,omitempty" bson:"numNfInstComplete,omitempty"`
 
 	PreferredSearch *Nrf_NFDisc_PreferredSearch `json:"preferredSearch,omitempty" yaml:"preferredSearch,omitempty" bson:"preferredSearch,omitempty"`
 

@@ -17,7 +17,7 @@ type Amf_Comm_RegistrationContextContainer struct {
 
 	AnType AccessType `json:"anType,omitempty" yaml:"anType,omitempty" bson:"anType,omitempty"`
 
-	AnN2ApId int32 `json:"anN2ApId,omitempty" yaml:"anN2ApId,omitempty" bson:"anN2ApId,omitempty"`
+	AnN2ApId *int64 `json:"anN2ApId,omitempty" yaml:"anN2ApId,omitempty" bson:"anN2ApId,omitempty"`
 
 	RanNodeId *GlobalRanNodeId `json:"ranNodeId,omitempty" yaml:"ranNodeId,omitempty" bson:"ranNodeId,omitempty"`
 
@@ -30,7 +30,7 @@ type Amf_Comm_RegistrationContextContainer struct {
 
 	UeContextRequest bool `json:"ueContextRequest,omitempty" yaml:"ueContextRequest,omitempty" bson:"ueContextRequest,omitempty"`
 
-	InitialAmfN2ApId int32 `json:"initialAmfN2ApId,omitempty" yaml:"initialAmfN2ApId,omitempty" bson:"initialAmfN2ApId,omitempty"`
+	InitialAmfN2ApId *int64 `json:"initialAmfN2ApId,omitempty" yaml:"initialAmfN2ApId,omitempty" bson:"initialAmfN2ApId,omitempty"`
 
 	// String identifying a IPv4 address formatted in the 'dotted decimal' notation as defined in
 	// RFC 1166.

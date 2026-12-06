@@ -14,5 +14,5 @@ type Nrf_NFMgmt_SeppInfo struct {
 	RemoteSnpnList []PlmnIdNid `json:"remoteSnpnList,omitempty" yaml:"remoteSnpnList,omitempty" bson:"remoteSnpnList,omitempty"`
 
 	// N32 purposes supported by the SEPP
-	N32Purposes []Plmninterconnect_N32Handshake_N32Purpose `json:"n32Purposes,omitempty" yaml:"n32Purposes,omitempty" bson:"n32Purposes,omitempty"`
+	N32Purposes []Sepp_N32Handshake_N32Purpose `json:"n32Purposes,omitempty" yaml:"n32Purposes,omitempty" bson:"n32Purposes,omitempty"`
 }

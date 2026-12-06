@@ -4,10 +4,10 @@ package models
 
 type Chf_ConvCharging_ISUPCause struct {
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	ISUPCauseLocation int32 `json:"iSUPCauseLocation,omitempty" yaml:"iSUPCauseLocation,omitempty" bson:"iSUPCauseLocation,omitempty"`
+	ISUPCauseLocation uint32 `json:"iSUPCauseLocation,omitempty" yaml:"iSUPCauseLocation,omitempty" bson:"iSUPCauseLocation,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	ISUPCauseValue int32 `json:"iSUPCauseValue,omitempty" yaml:"iSUPCauseValue,omitempty" bson:"iSUPCauseValue,omitempty"`
+	ISUPCauseValue uint32 `json:"iSUPCauseValue,omitempty" yaml:"iSUPCauseValue,omitempty" bson:"iSUPCauseValue,omitempty"`
 
 	ISUPCauseDiagnostics string `json:"iSUPCauseDiagnostics,omitempty" yaml:"iSUPCauseDiagnostics,omitempty" bson:"iSUPCauseDiagnostics,omitempty"`
 

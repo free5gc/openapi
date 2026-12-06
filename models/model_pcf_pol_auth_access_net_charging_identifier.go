@@ -5,7 +5,7 @@ package models
 // Describes the access network charging identifier.
 type Pcf_PolAuth_AccessNetChargingIdentifier struct {
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	AccNetChaIdValue int32 `json:"accNetChaIdValue,omitempty" yaml:"accNetChaIdValue,omitempty" bson:"accNetChaIdValue,omitempty"`
+	AccNetChaIdValue uint32 `json:"accNetChaIdValue,omitempty" yaml:"accNetChaIdValue,omitempty" bson:"accNetChaIdValue,omitempty"`
 
 	// A character string containing the access network charging identifier.
 	AccNetChargIdString string `json:"accNetChargIdString,omitempty" yaml:"accNetChargIdString,omitempty" bson:"accNetChargIdString,omitempty"`

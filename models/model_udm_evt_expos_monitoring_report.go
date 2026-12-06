@@ -8,7 +8,7 @@ import (
 
 type Udm_EvtExpos_MonitoringReport struct {
 	// Integer where the allowed values correspond to the value range of an unsigned 64-bit integer.
-	ReferenceId int32 `json:"referenceId,omitempty" yaml:"referenceId,omitempty" bson:"referenceId,omitempty"`
+	ReferenceId uint64 `json:"referenceId,omitempty" yaml:"referenceId,omitempty" bson:"referenceId,omitempty"`
 
 	EventType Udm_EvtExpos_EventType `json:"eventType,omitempty" yaml:"eventType,omitempty" bson:"eventType,omitempty"`
 

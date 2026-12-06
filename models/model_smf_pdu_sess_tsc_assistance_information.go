@@ -5,7 +5,7 @@ package models
 // TSC Assistance Information
 type Smf_PDUSess_TscAssistanceInformation struct {
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	Periodicity int32 `json:"periodicity,omitempty" yaml:"periodicity,omitempty" bson:"periodicity,omitempty"`
+	Periodicity uint32 `json:"periodicity,omitempty" yaml:"periodicity,omitempty" bson:"periodicity,omitempty"`
 
 	N6JitterInformation *Smf_PDUSess_N6JitterInformation `json:"n6JitterInformation,omitempty" yaml:"n6JitterInformation,omitempty" bson:"n6JitterInformation,omitempty"`
 }

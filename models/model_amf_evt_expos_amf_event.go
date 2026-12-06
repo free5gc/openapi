@@ -19,7 +19,7 @@ type Amf_EvtExpos_AmfEvent struct {
 	LocationTrendsFilterList []Amf_EvtExpos_LocationFilter `json:"locationTrendsFilterList,omitempty" yaml:"locationTrendsFilterList,omitempty" bson:"locationTrendsFilterList,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 64-bit integer.
-	RefId int32 `json:"refId,omitempty" yaml:"refId,omitempty" bson:"refId,omitempty"`
+	RefId uint64 `json:"refId,omitempty" yaml:"refId,omitempty" bson:"refId,omitempty"`
 
 	TrafficDescriptorList []Amf_EvtExpos_TrafficDescriptor `json:"trafficDescriptorList,omitempty" yaml:"trafficDescriptorList,omitempty" bson:"trafficDescriptorList,omitempty"`
 

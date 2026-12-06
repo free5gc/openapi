@@ -48,15 +48,15 @@ type Chf_ConvCharging_SMSChargingInformation struct {
 	SMDischargeTime *time.Time `json:"sMDischargeTime,omitempty" yaml:"sMDischargeTime,omitempty" bson:"sMDischargeTime,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	NumberofMessagesSent int32 `json:"numberofMessagesSent,omitempty" yaml:"numberofMessagesSent,omitempty" bson:"numberofMessagesSent,omitempty"`
+	NumberofMessagesSent uint32 `json:"numberofMessagesSent,omitempty" yaml:"numberofMessagesSent,omitempty" bson:"numberofMessagesSent,omitempty"`
 
 	SMServiceType Chf_ConvCharging_SMServiceType `json:"sMServiceType,omitempty" yaml:"sMServiceType,omitempty" bson:"sMServiceType,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	SMSequenceNumber int32 `json:"sMSequenceNumber,omitempty" yaml:"sMSequenceNumber,omitempty" bson:"sMSequenceNumber,omitempty"`
+	SMSequenceNumber uint32 `json:"sMSequenceNumber,omitempty" yaml:"sMSequenceNumber,omitempty" bson:"sMSequenceNumber,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	SMSresult int32 `json:"sMSresult,omitempty" yaml:"sMSresult,omitempty" bson:"sMSresult,omitempty"`
+	SMSresult uint32 `json:"sMSresult,omitempty" yaml:"sMSresult,omitempty" bson:"sMSresult,omitempty"`
 
 	// string with format 'date-time' as defined in OpenAPI.
 	SubmissionTime *time.Time `json:"submissionTime,omitempty" yaml:"submissionTime,omitempty" bson:"submissionTime,omitempty"`
@@ -66,7 +66,7 @@ type Chf_ConvCharging_SMSChargingInformation struct {
 	MessageReference string `json:"messageReference,omitempty" yaml:"messageReference,omitempty" bson:"messageReference,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	MessageSize int32 `json:"messageSize,omitempty" yaml:"messageSize,omitempty" bson:"messageSize,omitempty"`
+	MessageSize uint32 `json:"messageSize,omitempty" yaml:"messageSize,omitempty" bson:"messageSize,omitempty"`
 
 	MessageClass *Chf_ConvCharging_MessageClass `json:"messageClass,omitempty" yaml:"messageClass,omitempty" bson:"messageClass,omitempty"`
 

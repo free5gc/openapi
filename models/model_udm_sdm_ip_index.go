@@ -2,6 +2,11 @@
 
 package models
 
+import "encoding/json"
+
 // Represents the IP Index to be sent from UDM to the SMF (its value can be either an integer or a
 // string)
-type Udm_SDM_IpIndex struct{}
+type Udm_SDM_IpIndex struct {
+	// Raw holds the JSON value as received; see model_oneof_raw_json.go.
+	Raw json.RawMessage `json:"-" yaml:"-" bson:"-"`
+}

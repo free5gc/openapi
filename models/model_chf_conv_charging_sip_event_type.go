@@ -8,5 +8,5 @@ type Chf_ConvCharging_SIPEventType struct {
 	EventHeader string `json:"eventHeader,omitempty" yaml:"eventHeader,omitempty" bson:"eventHeader,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	ExpiresHeader int32 `json:"expiresHeader,omitempty" yaml:"expiresHeader,omitempty" bson:"expiresHeader,omitempty"`
+	ExpiresHeader uint32 `json:"expiresHeader,omitempty" yaml:"expiresHeader,omitempty" bson:"expiresHeader,omitempty"`
 }

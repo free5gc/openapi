@@ -3,4 +3,4 @@
 package models
 
 // UE Policy Transfer Failure Cause.
-type Pcf_UEPolCtrl_UePolicyTransferFailureCause struct{}
+type Pcf_UEPolCtrl_UePolicyTransferFailureCause string

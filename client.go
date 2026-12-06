@@ -196,6 +196,17 @@ func ParameterToString(obj interface{}, format string) string {
 	return fmt.Sprintf("%v", obj)
 }
 
+// csvSeparator marks, inside url.Values, the separators of an array query parameter that
+// AddQueryParams formats as "csv" ("style: form, explode: false"). PrepareRequest turns each
+// one into a literal COMMA after percent-encoding the values: TS 29.501 clause 5.3.13 requires
+// the separators to stay unescaped and a comma inside a value to be escaped, and TS 29.500
+// clause 5.2.10.2 requires every other comma in a query to be escaped. NUL never occurs in a
+// query parameter value.
+const csvSeparator = "\x00"
+
+// encodedCsvSeparator is csvSeparator as url.Values.Encode writes it.
+var encodedCsvSeparator = url.QueryEscape(csvSeparator)
+
 func AddQueryParams(queryParams *url.Values, name string, obj any, format string) error {
 	if value := reflect.ValueOf(obj); value.Kind() == reflect.Pointer {
 		obj = value.Elem().Interface()
@@ -211,25 +222,26 @@ func AddQueryParams(queryParams *url.Values, name string, obj any, format string
 		return nil
 	}
 
-	if reflect.TypeOf(obj).Kind() == reflect.Slice {
+	if value := reflect.ValueOf(obj); value.Kind() == reflect.Slice {
+		elems, objects := queryArrayElems(value)
+		if objects {
+			// TS 29.501 clause 5.3.13: arrays of JSON objects use the JSON syntax.
+			b, err := json.Marshal(obj)
+			if err != nil {
+				return fmt.Errorf("failed to marshal object to json: %w", err)
+			}
+			queryParams.Add(name, string(b))
+			return nil
+		}
 		switch format {
 		case "multi":
-			for _, v := range obj.([]string) {
-				queryParams.Add(name, fmt.Sprintf("%v", v))
+			for _, e := range elems {
+				queryParams.Add(name, e)
 			}
+		case "csv":
+			queryParams.Add(name, strings.Join(elems, csvSeparator))
 		default:
-			var delimiter string
-			switch format {
-			case "pipes":
-				delimiter = "|"
-			case "ssv":
-				delimiter = " "
-			case "tsv":
-				delimiter = "\t"
-			case "csv":
-				delimiter = ","
-			}
-			queryParams.Add(name, strings.Trim(strings.ReplaceAll(fmt.Sprint(obj), " ", delimiter), "[]"))
+			queryParams.Add(name, strings.Join(elems, arrayDelimiter(format)))
 		}
 		return nil
 	} else if t, ok := obj.(time.Time); ok {
@@ -239,6 +251,50 @@ func AddQueryParams(queryParams *url.Values, name string, obj any, format string
 
 	queryParams.Add(name, fmt.Sprintf("%v", obj))
 	return nil
+}
+
+// queryArrayElems formats each element of an array query parameter on its own, so that a value
+// containing a space, a comma or a bracket is kept whole. It reports objects when the elements
+// are JSON objects rather than simple types.
+func queryArrayElems(value reflect.Value) (elems []string, objects bool) {
+	elems = make([]string, 0, value.Len())
+	for i := 0; i < value.Len(); i++ {
+		e := value.Index(i)
+		for (e.Kind() == reflect.Pointer || e.Kind() == reflect.Interface) && !e.IsNil() {
+			e = e.Elem()
+		}
+		if t, ok := e.Interface().(time.Time); ok {
+			elems = append(elems, t.Format(time.RFC3339))
+			continue
+		}
+		switch e.Kind() {
+		case reflect.Struct, reflect.Map, reflect.Slice, reflect.Array:
+			return nil, true
+		}
+		elems = append(elems, fmt.Sprintf("%v", e.Interface()))
+	}
+	return elems, false
+}
+
+// arrayDelimiter is the separator of the non-csv array formats.
+func arrayDelimiter(format string) string {
+	switch format {
+	case "pipes":
+		return "|"
+	case "ssv":
+		return " "
+	case "tsv":
+		return "\t"
+	case "csv":
+		return ","
+	}
+	return ""
+}
+
+// encodeQuery percent-encodes the query parameters like url.Values.Encode, except that the
+// separators of "csv" arrays become literal commas (see csvSeparator).
+func encodeQuery(query url.Values) string {
+	return strings.ReplaceAll(query.Encode(), encodedCsvSeparator, ",")
 }
 
 // callAPI do the request.
@@ -405,7 +461,7 @@ func PrepareRequest(
 	}
 
 	// Encode the parameters.
-	url.RawQuery = query.Encode()
+	url.RawQuery = encodeQuery(query)
 
 	// Generate a new request
 	if body != nil {

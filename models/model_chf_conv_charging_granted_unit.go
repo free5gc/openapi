@@ -11,7 +11,7 @@ type Chf_ConvCharging_GrantedUnit struct {
 	TariffTimeChange *time.Time `json:"tariffTimeChange,omitempty" yaml:"tariffTimeChange,omitempty" bson:"tariffTimeChange,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	Time int32 `json:"time,omitempty" yaml:"time,omitempty" bson:"time,omitempty"`
+	Time uint32 `json:"time,omitempty" yaml:"time,omitempty" bson:"time,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 64-bit integer.
 	TotalVolume uint64 `json:"totalVolume,omitempty" yaml:"totalVolume,omitempty" bson:"totalVolume,omitempty"`

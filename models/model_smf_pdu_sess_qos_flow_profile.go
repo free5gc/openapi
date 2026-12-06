@@ -18,7 +18,7 @@ type Smf_PDUSess_QosFlowProfile struct {
 
 	Rqa ReflectiveQoSAttribute `json:"rqa,omitempty" yaml:"rqa,omitempty" bson:"rqa,omitempty"`
 
-	AdditionalQosFlowInfo *AdditionalQosFlowInfo `json:"additionalQosFlowInfo,omitempty" yaml:"additionalQosFlowInfo,omitempty" bson:"additionalQosFlowInfo,omitempty"`
+	AdditionalQosFlowInfo AdditionalQosFlowInfo `json:"additionalQosFlowInfo,omitempty" yaml:"additionalQosFlowInfo,omitempty" bson:"additionalQosFlowInfo,omitempty"`
 
 	QosMonitoringReq Smf_PDUSess_QosMonitoringReq `json:"qosMonitoringReq,omitempty" yaml:"qosMonitoringReq,omitempty" bson:"qosMonitoringReq,omitempty"`
 

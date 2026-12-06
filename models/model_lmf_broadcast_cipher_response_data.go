@@ -4,5 +4,5 @@ package models
 
 // Information within Ciphering Key Data Response.
 type Lmf_Broadcast_CipherResponseData struct {
-	DataAvailability *Lmf_Broadcast_DataAvailability `json:"dataAvailability,omitempty" yaml:"dataAvailability,omitempty" bson:"dataAvailability,omitempty"`
+	DataAvailability Lmf_Broadcast_DataAvailability `json:"dataAvailability,omitempty" yaml:"dataAvailability,omitempty" bson:"dataAvailability,omitempty"`
 }

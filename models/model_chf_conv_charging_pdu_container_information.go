@@ -18,7 +18,7 @@ type Chf_ConvCharging_PDUContainerInformation struct {
 	QoSCharacteristics *Pcf_SMPolCtrl_QosCharacteristics `json:"qoSCharacteristics,omitempty" yaml:"qoSCharacteristics,omitempty" bson:"qoSCharacteristics,omitempty"`
 
 	// Integer where the allowed values correspond to the value range of an unsigned 32-bit integer.
-	AfChargingIdentifier int32 `json:"afChargingIdentifier,omitempty" yaml:"afChargingIdentifier,omitempty" bson:"afChargingIdentifier,omitempty"`
+	AfChargingIdentifier uint32 `json:"afChargingIdentifier,omitempty" yaml:"afChargingIdentifier,omitempty" bson:"afChargingIdentifier,omitempty"`
 
 	// Application provided charging identifier allowing correlation of charging information.
 	AfChargingIdString string `json:"afChargingIdString,omitempty" yaml:"afChargingIdString,omitempty" bson:"afChargingIdString,omitempty"`

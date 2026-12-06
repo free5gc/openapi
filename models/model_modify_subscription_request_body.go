@@ -3,7 +3,6 @@
 package models
 
 import (
-	"github.com/free5gc/openapi/decode"
 	"github.com/free5gc/openapi/encode"
 )
 
@@ -16,5 +15,5 @@ type ModifySubscriptionRequestBody struct {
 func (o ModifySubscriptionRequestBody) MarshalJSON() ([]byte, error) { return encode.OneOf(&o) }
 
 func (o *ModifySubscriptionRequestBody) UnmarshalJSON(data []byte) error {
-	return decode.OneOf(data, o)
+	return unmarshalAmfUpdateBody(data, &o.AmfUpdateEventSubscriptions, &o.AmfUpdateEventOptions)
 }

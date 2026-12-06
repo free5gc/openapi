@@ -2,5 +2,10 @@
 
 package models
 
-// Indicates the result of Ciphering Data Set storage.
-type Lmf_Broadcast_StorageOutcome struct{}
+type Lmf_Broadcast_StorageOutcome string
+
+// List of Lmf_Broadcast_StorageOutcome
+const (
+	Lmf_Broadcast_StorageOutcome_SUCCESSFUL Lmf_Broadcast_StorageOutcome = "STORAGE_SUCCESSFUL" // #nosec G101
+	Lmf_Broadcast_StorageOutcome_FAILED     Lmf_Broadcast_StorageOutcome = "STORAGE_FAILED"     // #nosec G101
+)
