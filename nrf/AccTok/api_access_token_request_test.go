@@ -3,10 +3,10 @@ package AccTok
 import (
 	"context"
 	"net/http"
-	"net/http/httptest"
 	"testing"
 
 	"github.com/free5gc/openapi/models"
+	"github.com/free5gc/openapi/testutil"
 )
 
 func TestAccessTokenRequestCCAIsRequestScoped(t *testing.T) {
@@ -16,7 +16,7 @@ func TestAccessTokenRequestCCAIsRequestScoped(t *testing.T) {
 		inBody                      bool
 	}
 	requests := make(chan received, 3)
-	server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+	server := testutil.NewTLS(t).Server(t, http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		if err := r.ParseForm(); err != nil {
 			t.Error(err)
 		}

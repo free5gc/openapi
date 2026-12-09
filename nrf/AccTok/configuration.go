@@ -91,3 +91,9 @@ func (c *Configuration) Metrics() openapi.RequestMetricsHook {
 func (c *Configuration) SetMetrics(h openapi.RequestMetricsHook) {
 	c.MetricsHook = h
 }
+
+// OAuthTLSRequired makes token requests use the verified mutual TLS client,
+// including callers that invoke this API without the OAuth token helper.
+func (c *Configuration) OAuthTLSRequired() bool {
+	return true
+}

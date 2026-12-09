@@ -2,7 +2,6 @@ package oauth
 
 import (
 	"net/http"
-	"net/http/httptest"
 	"sync/atomic"
 	"testing"
 
@@ -11,6 +10,7 @@ import (
 	"github.com/free5gc/openapi"
 	"github.com/free5gc/openapi/models"
 	"github.com/free5gc/openapi/nrf/AccTok"
+	"github.com/free5gc/openapi/testutil"
 )
 
 func TestGetTokenCtxRejectsInvalidSuccessResponse(t *testing.T) {
@@ -24,7 +24,7 @@ func TestGetTokenCtxRejectsInvalidSuccessResponse(t *testing.T) {
 	} {
 		t.Run(tc.name, func(t *testing.T) {
 			var calls atomic.Int32
-			server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+			server := testutil.NewTLS(t).Server(t, http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 				w.Header().Set("Content-Type", "application/json")
 				if calls.Add(1) == 1 {
 					_, _ = w.Write([]byte(tc.body))

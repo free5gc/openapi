@@ -78,10 +78,14 @@ func ConfigureHTTP2Clients(readIdleTimeout, pingTimeout time.Duration, verifyOpt
 	}
 	defaultHTTP2ClientsMu.Lock()
 	defer defaultHTTP2ClientsMu.Unlock()
-	if readIdleTimeout == defaultReadIdleTimeout && pingTimeout == defaultPingTimeout && verify == defaultTLSVerify {
+	if oauthHTTP2Client == nil && readIdleTimeout == defaultReadIdleTimeout && pingTimeout == defaultPingTimeout && verify == defaultTLSVerify {
 		return nil
 	}
 	previous := []*http.Client{innerHTTP2Client, innerHTTP2CleartextClient, nfmHTTP2Client, nfmHTTP2CleartextClient}
+	if oauthHTTP2Client != nil {
+		previous = append(previous, oauthHTTP2Client)
+	}
+	oauthHTTP2Client, oauthTLSConfig, oauthNRFOrigin = nil, nil, ""
 	innerHTTP2Client = NewHttp2Client(true, verify, ClientTimeout, readIdleTimeout, pingTimeout)
 	innerHTTP2CleartextClient = NewHttp2Client(false, verify, ClientTimeout, readIdleTimeout, pingTimeout)
 	nfmHTTP2Client = NewHttp2Client(true, verify, NfmClientTimeout, readIdleTimeout, pingTimeout)
@@ -261,6 +265,44 @@ func CallAPI(cfg Configuration, request *http.Request) (*http.Response, error) {
 }
 
 func selectHTTPClient(cfg Configuration, request *http.Request) (*http.Client, error) {
+	protected := request.Context().Value(ContextOAuth2) != nil ||
+		strings.HasPrefix(strings.ToLower(request.Header.Get("Authorization")), "bearer ")
+	if endpoint, ok := cfg.(interface{ OAuthTLSRequired() bool }); ok {
+		protected = protected || endpoint.OAuthTLSRequired()
+	}
+	defaultHTTP2ClientsMu.RLock()
+	protected = protected || (oauthNRFOrigin != "" && strings.EqualFold(request.URL.Host, oauthNRFOrigin))
+	secureClient := oauthHTTP2Client
+	defaultHTTP2ClientsMu.RUnlock()
+	if protected {
+		if err := RequireHTTPS(request.URL.String()); err != nil {
+			return nil, err
+		}
+		if secureClient == nil {
+			return nil, fmt.Errorf("OAuth requires configured mutual TLS")
+		}
+		// Protected requests cannot inherit an unchecked custom transport or
+		// redirect policy. Preserve the caller's timeout and any stricter
+		// redirect restriction, while retaining the authenticated transport.
+		requestClient := *secureClient
+		var redirectPolicy func(*http.Request, []*http.Request) error
+		if custom := cfg.HTTPClient(); custom != nil {
+			requestClient.Timeout = custom.Timeout
+			redirectPolicy = custom.CheckRedirect
+		}
+		if provider, ok := cfg.(RedirectPolicyProvider); ok && provider.RedirectPolicy() != nil {
+			redirectPolicy = provider.RedirectPolicy()
+		}
+		if redirectPolicy != nil {
+			requestClient.CheckRedirect = func(req *http.Request, via []*http.Request) error {
+				if err := secureClient.CheckRedirect(req, via); err != nil {
+					return err
+				}
+				return redirectPolicy(req, via)
+			}
+		}
+		return &requestClient, nil
+	}
 	client := cfg.HTTPClient()
 	if client == nil {
 		defaultHTTP2ClientsMu.RLock()
@@ -653,6 +695,9 @@ func InterceptInnerHttp2Client(t *testing.T, https bool) {
 	c := innerHTTP2CleartextClient
 	if https {
 		c = innerHTTP2Client
+		if oauthHTTP2Client != nil {
+			c = oauthHTTP2Client
+		}
 	}
 	defaultHTTP2ClientsMu.RUnlock()
 	observer := func(request *http.Request, mock gock.Mock) {
