@@ -76,6 +76,9 @@ func GetTokenCtx(
 	if err := request.validate(); err != nil {
 		return nil, nil, err
 	}
+	if err := openapi.ValidateOAuthTLS("https", request.NRFURI); err != nil {
+		return nil, nil, err
+	}
 	tok, pd, err := sendAccTokenReq(request)
 	if err != nil {
 		return nil, pd, err
