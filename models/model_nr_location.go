@@ -45,4 +45,6 @@ type NrLocation struct {
 	GeodeticInformation string `json:"geodeticInformation,omitempty" yaml:"geodeticInformation,omitempty" bson:"geodeticInformation,omitempty"`
 
 	GlobalGnbId *GlobalRanNodeId `json:"globalGnbId,omitempty" yaml:"globalGnbId,omitempty" bson:"globalGnbId,omitempty"`
+
+	NtnTaiInfo *NtnTaiInfo `json:"ntnTaiInfo,omitempty" yaml:"ntnTaiInfo,omitempty" bson:"ntnTaiInfo,omitempty"`
 }
