@@ -23,4 +23,6 @@ type Pcf_UEPolCtrl_UeRequestedValueRep struct {
 	PlmnId *PlmnIdNid `json:"plmnId,omitempty" yaml:"plmnId,omitempty" bson:"plmnId,omitempty"`
 
 	ConnectState Amf_EvtExpos_CmState `json:"connectState,omitempty" yaml:"connectState,omitempty" bson:"connectState,omitempty"`
+
+	SatBackhaulCategory SatelliteBackhaulCategory `json:"satBackhaulCategory,omitempty" yaml:"satBackhaulCategory,omitempty" bson:"satBackhaulCategory,omitempty"`
 }

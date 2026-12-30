@@ -319,4 +319,9 @@ type Smf_PDUSess_SmContextCreateData struct {
 	AnchorSmfOauth2Required bool `json:"anchorSmfOauth2Required,omitempty" yaml:"anchorSmfOauth2Required,omitempty" bson:"anchorSmfOauth2Required,omitempty"`
 
 	SmContextSmfOauth2Required bool `json:"smContextSmfOauth2Required,omitempty" yaml:"smContextSmfOauth2Required,omitempty" bson:"smContextSmfOauth2Required,omitempty"`
+	// A string carrying the GEO Satellite ID.
+	GeoSatelliteId string `json:"geoSatelliteId,omitempty" yaml:"geoSatelliteId,omitempty" bson:"geoSatelliteId,omitempty"`
+
+	// Unique identifier of a satellite.
+	ServingSatelliteId string `json:"servingSatelliteId,omitempty" yaml:"servingSatelliteId,omitempty" bson:"servingSatelliteId,omitempty"`
 }

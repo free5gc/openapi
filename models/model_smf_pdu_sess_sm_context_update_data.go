@@ -154,4 +154,9 @@ type Smf_PDUSess_SmContextUpdateData struct {
 	PcfUeCallbackInfo *PcfUeCallbackInfo `json:"pcfUeCallbackInfo,omitempty" yaml:"pcfUeCallbackInfo,omitempty" bson:"pcfUeCallbackInfo,omitempty"`
 
 	SatelliteBackhaulCat SatelliteBackhaulCategory `json:"satelliteBackhaulCat,omitempty" yaml:"satelliteBackhaulCat,omitempty" bson:"satelliteBackhaulCat,omitempty"`
+	// A string carrying the GEO Satellite ID.
+	GeoSatelliteId string `json:"geoSatelliteId,omitempty" yaml:"geoSatelliteId,omitempty" bson:"geoSatelliteId,omitempty"`
+
+	// Unique identifier of a satellite.
+	ServingSatelliteId string `json:"servingSatelliteId,omitempty" yaml:"servingSatelliteId,omitempty" bson:"servingSatelliteId,omitempty"`
 }

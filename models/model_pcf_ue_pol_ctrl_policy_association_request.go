@@ -100,4 +100,6 @@ type Pcf_UEPolCtrl_PolicyAssociationRequest struct {
 	// there are  defined features for an API, all features that would be represented by characters
 	// that are not  present in the string are not supported.
 	SuppFeat string `json:"suppFeat,omitempty" yaml:"suppFeat,omitempty" bson:"suppFeat,omitempty"`
+
+	SatBackhaulCategory SatelliteBackhaulCategory `json:"satBackhaulCategory,omitempty" yaml:"satBackhaulCategory,omitempty" bson:"satBackhaulCategory,omitempty"`
 }

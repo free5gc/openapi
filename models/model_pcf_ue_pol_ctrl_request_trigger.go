@@ -23,4 +23,5 @@ const (
 	Pcf_UEPolCtrl_RequestTrigger_CON_STATE_CH      Pcf_UEPolCtrl_RequestTrigger = "CON_STATE_CH"      // #nosec G101
 	Pcf_UEPolCtrl_RequestTrigger_GROUP_ID_LIST_CHG Pcf_UEPolCtrl_RequestTrigger = "GROUP_ID_LIST_CHG" // #nosec G101
 	Pcf_UEPolCtrl_RequestTrigger_UE_CAP_CH         Pcf_UEPolCtrl_RequestTrigger = "UE_CAP_CH"         // #nosec G101
+	Pcf_UEPolCtrl_RequestTrigger_SAT_CATEGORY_CHG  Pcf_UEPolCtrl_RequestTrigger = "SAT_CATEGORY_CHG"  // #nosec G101
 )

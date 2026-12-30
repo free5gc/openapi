@@ -16,9 +16,13 @@ type SatelliteBackhaulCategory string
 
 // List of SatelliteBackhaulCategory
 const (
-	SatelliteBackhaulCategory_GEO           SatelliteBackhaulCategory = "GEO"           // #nosec G101
-	SatelliteBackhaulCategory_MEO           SatelliteBackhaulCategory = "MEO"           // #nosec G101
-	SatelliteBackhaulCategory_LEO           SatelliteBackhaulCategory = "LEO"           // #nosec G101
-	SatelliteBackhaulCategory_OTHER_SAT     SatelliteBackhaulCategory = "OTHER_SAT"     // #nosec G101
-	SatelliteBackhaulCategory_NON_SATELLITE SatelliteBackhaulCategory = "NON_SATELLITE" // #nosec G101
+	SatelliteBackhaulCategory_GEO               SatelliteBackhaulCategory = "GEO"               // #nosec G101
+	SatelliteBackhaulCategory_MEO               SatelliteBackhaulCategory = "MEO"               // #nosec G101
+	SatelliteBackhaulCategory_LEO               SatelliteBackhaulCategory = "LEO"               // #nosec G101
+	SatelliteBackhaulCategory_OTHER_SAT         SatelliteBackhaulCategory = "OTHER_SAT"         // #nosec G101
+	SatelliteBackhaulCategory_DYNAMIC_GEO       SatelliteBackhaulCategory = "DYNAMIC_GEO"       // #nosec G101
+	SatelliteBackhaulCategory_DYNAMIC_MEO       SatelliteBackhaulCategory = "DYNAMIC_MEO"       // #nosec G101
+	SatelliteBackhaulCategory_DYNAMIC_LEO       SatelliteBackhaulCategory = "DYNAMIC_LEO"       // #nosec G101
+	SatelliteBackhaulCategory_DYNAMIC_OTHER_SAT SatelliteBackhaulCategory = "DYNAMIC_OTHER_SAT" // #nosec G101
+	SatelliteBackhaulCategory_NON_SATELLITE     SatelliteBackhaulCategory = "NON_SATELLITE"     // #nosec G101
 )
