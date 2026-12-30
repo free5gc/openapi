@@ -57,4 +57,6 @@ type Pcf_UEPolCtrl_PolicyAssociationUpdateRequest struct {
 	GroupIds []string `json:"groupIds,omitempty" yaml:"groupIds,omitempty" bson:"groupIds,omitempty"`
 
 	ProSeCapab []Pcf_UEPolCtrl_ProSeCapability `json:"proSeCapab,omitempty" yaml:"proSeCapab,omitempty" bson:"proSeCapab,omitempty"`
+
+	SatBackhaulCategory SatelliteBackhaulCategory `json:"satBackhaulCategory,omitempty" yaml:"satBackhaulCategory,omitempty" bson:"satBackhaulCategory,omitempty"`
 }
